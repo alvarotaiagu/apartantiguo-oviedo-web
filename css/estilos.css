@@ -282,10 +282,21 @@ html[data-zona="hoja"] .vista { visibility: hidden; }
 .sitios--previstos { list-style: none; display: grid; gap: 6px; margin-bottom: 1rem; }
 .sitios--previstos li { display: flex; justify-content: space-between; gap: 12px; padding: 8px 0; border-bottom: 1px solid var(--linea); }
 .cerca__fuente { font-size: .85rem; color: var(--texto-suave); margin: 1rem 0 0; }
+/* Móvil: con dos columnas de minutos el nombre se quedaba en ~110 px, se partía en tres líneas y «Campoamor» pisaba
+   los minutos (visto por Álvaro, 2026-12-02). El nombre ocupa la fila entera y los minutos van debajo, cada uno con
+   su edificio delante; la cabecera de columnas sobra. */
 @media (max-width: 599px) {
-  .sitios__cab, .sitio { grid-template-columns: 24px minmax(0, 1fr) 76px 76px; gap: 8px; padding-inline: 6px; }
+  .sitios__cab { display: none; }
+  .sitio { grid-template-columns: 24px minmax(0, 1fr) minmax(0, 1fr); grid-template-areas: "ico nom nom" ". alt isi"; column-gap: 10px; row-gap: 4px; padding: 10px 8px; align-items: baseline; }
+  .sitio .ico { grid-area: ico; width: 22px; height: 22px; align-self: center; }
+  .sitio__nom { grid-area: nom; }
+  .sitio__min[data-desde="altamirano"] { grid-area: alt; }
+  .sitio__min[data-desde="san-isidoro"] { grid-area: isi; }
+  .sitio__min[data-desde="altamirano"]::before { content: "Altamirano "; }
+  .sitio__min[data-desde="san-isidoro"]::before { content: "San Isidoro "; }
+  .sitio__min::before { font-size: .8rem; color: var(--texto-suave); }
+  .sitio__min .cifra { font-size: 1.05rem; }
   .sitio__min small { display: none; }
-  .sitio .ico { width: 22px; height: 22px; }
 }
 
 /* ============ 6 · Reservar ============ */
@@ -462,5 +473,7 @@ html.con-foco :focus-visible { outline-width: 1px; outline-offset: 5px; }
   .edificio, .cerca, .reservar, .llegar { padding-top: 52svh; }
   .apto { padding-top: 50svh; }
   .casas { padding-top: 44svh; }
-  .vista { bottom: 12px; right: 12px; min-height: 40px; padding: 0 10px; font-size: .85rem; }
+  /* solo el icono (44 × 44): con el texto tapaba las listas al bajar; el texto queda para el lector de pantalla */
+  .vista { bottom: 12px; right: 12px; width: 44px; min-height: 44px; padding: 0; justify-content: center; font-size: .85rem; }
+  .vista span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 }
