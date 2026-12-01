@@ -1,0 +1,78 @@
+/* Apartantiguo · la maqueta (agente Mundo 3D): el hueco fijo detrás del contenido, su póster, el plan B (SVG), el 3D y
+   los rótulos proyectados. Solo LEE las variables de la Web (--fondo, --texto, --marca, --cobalto…). */
+
+.mundo.mundo--montado { touch-action: pan-y; background: var(--mundo-fondo-b, var(--fondo)); }
+.mundo-fondo { position: absolute; inset: 0; background: linear-gradient(180deg, var(--mundo-fondo-a, var(--fondo)) 0%, var(--mundo-fondo-b, var(--fondo)) 70%); }
+.mundo--sobre { cursor: pointer; }
+
+/* el póster: el plano en axonometría (img/mundo/poster-*.webp), lo primero que se pinta; se va cuando llega el plan B o el 3D */
+.mundo-poster, .mundo-poster img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.mundo-poster img { object-fit: cover; object-position: 50% 50%; }
+.mundo-poster { transition: opacity .7s ease; }
+.mundo--planb-listo .mundo-poster, .mundo--3d-listo .mundo-poster { opacity: 0; }
+
+/* el plan B: la misma maqueta en SVG; la lámina se mueve y escala con el recorrido */
+.mundo-planb { position: absolute; inset: 0; overflow: hidden; opacity: 0; transition: opacity .8s ease; transform-origin: 50% 46%; }
+.mundo--planb-listo .mundo-planb { opacity: 1; }
+.mundo-planb__lamina { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
+.mundo-planb__lamina.se-mueve { will-change: transform; }
+.pb-svg { display: block; overflow: visible; }
+.pb-t { fill: var(--pb-t, #F1EEE8); }
+.pb-l { fill: var(--pb-l, #DCD7CD); }
+.pb-r { fill: var(--pb-r, #E7E3DB); }
+.pb-aguja { fill: var(--pb-r, #E7E3DB); stroke: var(--pb-l, #DCD7CD); stroke-width: .6; }
+.pb-ct { fill: var(--pb-ct, var(--marca)); }
+.pb-cl { fill: var(--pb-cl, var(--marca)); }
+.pb-cr { fill: var(--pb-cr, var(--marca)); }
+.pb-canto-l { fill: #D3CEC3; }
+.pb-canto-r { fill: #DDD8CE; }
+.pb-jardin { fill: var(--marca); fill-opacity: .72; }
+.pb-sombra { fill: #23293A; fill-opacity: var(--pb-sombra, .26); }
+.pb-noche { fill: #0E1830; opacity: var(--pb-noche, 0); mix-blend-mode: multiply; pointer-events: none; }
+.pb-luz { fill: #FFD59A; opacity: calc(var(--pb-luces, 0) * .55); mix-blend-mode: screen; }
+.pb-ruta { fill: none; stroke: var(--texto); stroke-width: 2.5px; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.pb-ruta--b { stroke: var(--cobalto); stroke-dasharray: 6 5; }
+.pb-anillo { fill: none; stroke: var(--cobalto); stroke-width: 3px; vector-effect: non-scaling-stroke; }
+
+/* el 3D */
+.mundo-3d { position: absolute; inset: 0; opacity: 0; transition: opacity .6s ease; }
+.mundo--3d-listo .mundo-3d { opacity: 1; }
+.mundo-lienzo { display: block; width: 100%; height: 100%; }
+
+/* rótulos proyectados (HTML: nítidos). El ancla es la punta del palo; la cartela va encima, centrada */
+.mundo-rotulos { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.mundo-rotulo { position: absolute; left: 0; top: 0; width: 0; height: 0; opacity: 0; visibility: hidden; transition: opacity .35s ease, visibility 0s linear .35s; }
+.mundo-rotulo.es-visto { opacity: 1; visibility: visible; transition: opacity .35s ease, visibility 0s; }
+.mundo-rotulo__caja { position: absolute; left: var(--desvio, 0px); bottom: 0; display: block; transform: translate(-50%, 10px); padding: 5px 9px 6px; background: var(--superficie); color: var(--texto); border: 1.5px solid var(--texto); box-shadow: 0 3px 0 var(--canto, #D5D8CF); font: 600 .82rem/1.15 var(--letra-texto); font-stretch: 92%; white-space: nowrap; transition: transform .5s var(--curva, cubic-bezier(.2, .8, .2, 1)); }
+.mundo-rotulo.es-visto .mundo-rotulo__caja { transform: translate(-50%, 0); }
+.mundo-rotulo__caja b { display: block; font-weight: 650; }
+.mundo-rotulo__caja > span { display: block; margin-top: 2px; font-weight: 500; font-size: .74rem; color: var(--texto-suave); }
+.mundo-rotulo__palo { position: absolute; left: -.75px; top: 0; width: 1.5px; height: var(--palo, 0); background: var(--texto); transform-origin: 50% 100%; transform: scaleY(0); transition: transform .5s var(--curva, cubic-bezier(.2, .8, .2, 1)); }
+.mundo-rotulo.es-visto .mundo-rotulo__palo { transform: scaleY(1); }
+.mundo-rotulo--casa .mundo-rotulo__caja { background: var(--marca); color: var(--sobre-acento, #F4F4F0); border-color: var(--marca-hondo, #26391F); box-shadow: 0 3px 0 var(--marca-hondo, #26391F); }
+.mundo-rotulo--casa .mundo-rotulo__caja > span { color: var(--sobre-acento, #F4F4F0); }
+.mundo-rotulo--sitio .mundo-rotulo__caja { border-color: var(--cobalto); }
+.mundo-rotulo--sitio .mundo-rotulo__palo { background: var(--cobalto); }
+.mundo-rotulo--ref .mundo-rotulo__caja { font-weight: 500; padding: 3px 7px 4px; }
+
+/* el cielo de ahora, en una línea */
+.mundo-nota { position: absolute; right: max(12px, var(--margen, 16px)); top: calc(var(--cabecera, 64px) + 10px); margin: 0; padding: 3px 8px; background: var(--superficie); color: var(--texto-suave); font: 500 .74rem/1.2 var(--letra-texto); pointer-events: none; }
+.mundo-nota:empty { display: none; }
+html[data-zona="hoja"] .mundo-nota { visibility: hidden; }
+
+/* ?fps */
+.mundo-fps { position: absolute; left: 8px; top: calc(var(--cabecera, 64px) + 8px); z-index: 2; margin: 0; padding: 6px 8px; background: rgba(255, 255, 255, .9); color: #111; font: 11px/1.35 ui-monospace, Consolas, monospace; white-space: pre; pointer-events: none; }
+
+/* Sobria y movimiento reducido: los rótulos aparecen sin levantarse */
+.densidad-sobria .mundo-rotulo__caja, .densidad-sobria .mundo-rotulo__palo, .densidad-sobria .mundo-rotulo { transition: none; }
+.densidad-sobria .mundo-rotulo__caja { transform: translate(-50%, 0); }
+.densidad-sobria .mundo-rotulo__palo { transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  .mundo-poster, .mundo-planb, .mundo-3d, .mundo-rotulo, .mundo-rotulo__caja, .mundo-rotulo__palo { transition: none; }
+  .mundo-rotulo__caja { transform: translate(-50%, 0); }
+  .mundo-rotulo__palo { transform: none; }
+}
+@media (max-width: 759px) {
+  .mundo-rotulo__caja { font-size: .76rem; padding: 4px 7px 5px; }
+  .mundo-rotulo__caja > span { font-size: .7rem; }
+}

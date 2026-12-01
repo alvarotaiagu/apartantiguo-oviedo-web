@@ -1,0 +1,40 @@
+{
+ "fecha": "2026-12-01",
+ "destino": {
+  "nombre": "Aparcamiento La Escandalera",
+  "id": "aparcamiento-la-escandalera",
+  "lat": 43.361961,
+  "lon": -5.847653,
+  "de": "mundo-sitios"
+ },
+ "fuente": "OSRM (routing.openstreetmap.de, coche) sobre OpenStreetMap (ODbL); orígenes de Nominatim",
+ "rutas": [
+  {
+   "id": "aeropuerto",
+   "nombre": "el aeropuerto de Asturias",
+   "lat": 43.561619,
+   "lon": -6.0309098,
+   "osm": "way/35951935",
+   "minutos": 37,
+   "km": 46.8
+  },
+  {
+   "id": "gijon",
+   "nombre": "Gijón",
+   "lat": 43.5449908,
+   "lon": -5.6625808,
+   "osm": "way/4716341",
+   "minutos": 27,
+   "km": 30.3
+  },
+  {
+   "id": "leon",
+   "nombre": "León",
+   "lat": 42.5979328,
+   "lon": -5.571842,
+   "osm": "way/1239278083",
+   "minutos": 94,
+   "km": 124.3
+  }
+ ]
+}

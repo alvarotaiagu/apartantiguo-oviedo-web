@@ -1,0 +1,567 @@
+{
+ "altamirano": {
+  "lat": 43.361533,
+  "lon": -5.845622,
+  "cota": 230.1,
+  "catastro": "9650002TP6095S",
+  "fuente": "Dirección General del Catastro: dirección INSPIRE (wfsAD, punto «Entrance» de CL ALTAMIRANO 13), parcela (wfsCP), edificio (wfsBU) y Consulta_DNPLOC / Consulta_RCCOOR, 2026-12-01; ortofoto PNOA (© IGN, CC BY 4.0); cota del MDT05 del IGN (CC BY 4.0). Comprobación en MUNDO.md, «Los dos portales».",
+  "nombre": "Altamirano 13",
+  "direccion": "Calle Altamirano, 13 · 33003 Oviedo",
+  "que_es": "el portal (punto de acceso de la dirección en el Catastro, en el lindero de la calle)",
+  "rumbo_fachada": 345,
+  "fachada_hacia": "nornoroeste",
+  "portal_a_lindero_m": 0.4,
+  "plantas_sobre_rasante": 4,
+  "huella_m2": 151,
+  "parcela": {
+   "rc": "9650002TP6095S",
+   "m2": 151,
+   "centro": [
+    43.361487,
+    -5.845598
+   ],
+   "anillo": [
+    [
+     43.361537,
+     -5.845512
+    ],
+    [
+     43.361537,
+     -5.845511
+    ],
+    [
+     43.361461,
+     -5.845498
+    ],
+    [
+     43.36146,
+     -5.8455
+    ],
+    [
+     43.361437,
+     -5.845609
+    ],
+    [
+     43.361425,
+     -5.845669
+    ],
+    [
+     43.361426,
+     -5.845669
+    ],
+    [
+     43.361513,
+     -5.845706
+    ],
+    [
+     43.361525,
+     -5.845644
+    ],
+    [
+     43.361539,
+     -5.84557
+    ],
+    [
+     43.361541,
+     -5.845564
+    ],
+    [
+     43.361537,
+     -5.845512
+    ]
+   ]
+  },
+  "partes": [
+   {
+    "id": "9650002TP6095S_part1",
+    "pisos": 3,
+    "bajo": 1,
+    "anillo": [
+     [
+      43.36143,
+      -5.845645
+     ],
+     [
+      43.361425,
+      -5.845669
+     ],
+     [
+      43.361426,
+      -5.845669
+     ],
+     [
+      43.361436,
+      -5.845673
+     ],
+     [
+      43.361459,
+      -5.845683
+     ],
+     [
+      43.361464,
+      -5.845685
+     ],
+     [
+      43.361482,
+      -5.845693
+     ],
+     [
+      43.361484,
+      -5.845693
+     ],
+     [
+      43.361507,
+      -5.845703
+     ],
+     [
+      43.361513,
+      -5.845706
+     ],
+     [
+      43.361525,
+      -5.845644
+     ],
+     [
+      43.361529,
+      -5.845626
+     ],
+     [
+      43.361538,
+      -5.845577
+     ],
+     [
+      43.361539,
+      -5.84557
+     ],
+     [
+      43.361541,
+      -5.845564
+     ],
+     [
+      43.361537,
+      -5.845512
+     ],
+     [
+      43.361537,
+      -5.845511
+     ],
+     [
+      43.361534,
+      -5.84551
+     ],
+     [
+      43.361528,
+      -5.84556
+     ],
+     [
+      43.361536,
+      -5.845563
+     ],
+     [
+      43.361522,
+      -5.845635
+     ],
+     [
+      43.361511,
+      -5.845631
+     ],
+     [
+      43.361502,
+      -5.845675
+     ],
+     [
+      43.36143,
+      -5.845645
+     ]
+    ]
+   },
+   {
+    "id": "9650002TP6095S_part2",
+    "pisos": 4,
+    "bajo": 1,
+    "anillo": [
+     [
+      43.36143,
+      -5.845645
+     ],
+     [
+      43.361502,
+      -5.845675
+     ],
+     [
+      43.361511,
+      -5.845631
+     ],
+     [
+      43.361522,
+      -5.845635
+     ],
+     [
+      43.361536,
+      -5.845563
+     ],
+     [
+      43.361528,
+      -5.84556
+     ],
+     [
+      43.361534,
+      -5.84551
+     ],
+     [
+      43.361461,
+      -5.845498
+     ],
+     [
+      43.36146,
+      -5.8455
+     ],
+     [
+      43.361437,
+      -5.845609
+     ],
+     [
+      43.36143,
+      -5.845645
+     ]
+    ]
+   }
+  ],
+  "catastroFicha": {
+   "rc": "9650002TP6095S",
+   "direccionCatastro": "CL ALTAMIRANO 13 33003 OVIEDO (ASTURIAS)",
+   "uso": "Ocio y Hosteleria",
+   "m2Construidos": 688,
+   "ano": 2019,
+   "codigoPostalCatastro": "33003",
+   "plantas": [
+    {
+     "uso": "Comercio",
+     "planta": "00",
+     "m2": 105
+    },
+    {
+     "uso": "Hotelero",
+     "planta": "01",
+     "m2": 156
+    },
+    {
+     "uso": "Hotelero",
+     "planta": "02",
+     "m2": 154
+    },
+    {
+     "uso": "Hotelero",
+     "planta": "03",
+     "m2": 115
+    },
+    {
+     "uso": "Almacen",
+     "planta": "-1",
+     "m2": 114
+    },
+    {
+     "uso": "Hotelero",
+     "planta": "OR",
+     "m2": 44
+    }
+   ]
+  },
+  "partida": {
+   "lat": 43.361565,
+   "lon": -5.845581,
+   "de": "Turismo Asturias",
+   "parcela_catastro": null,
+   "a_metros_del_portal": 4.9
+  },
+  "vecinos_misma_calle": [
+   "1",
+   "2",
+   "4",
+   "6",
+   "8",
+   "9",
+   "11",
+   "12",
+   "13",
+   "6I"
+  ],
+  "plantas_maqueta": {
+   "9650002TP6095S_part2": 4,
+   "9650002TP6095S_part1": 3
+  },
+  "nota": "Esquina de la calle Altamirano con la plaza de Riego: el portal da a la calle Altamirano (fachada al nornoroeste, frente al jardín arbolado del Palacio de Malleza-Toreno); la plaza queda al suroeste. Catastro: la parte principal tiene planta baja y tres más (4 niveles) y la de la esquina, 3. Su callejero da sótano (almacén), planta baja (comercio, 105 m²), 1.ª a 3.ª (hotelero) y una «OR» de 44 m² sin explicar. Año del Catastro 2019 (la reforma; su web dice «inaugurados en julio de 2020»). La coordenada de Turismo Asturias cae en la calle, a 4,9 m del portal."
+ },
+ "san-isidoro": {
+  "lat": 43.361095,
+  "lon": -5.84291,
+  "cota": 229.4,
+  "catastro": "9750309TP6095S",
+  "fuente": "Dirección General del Catastro: dirección INSPIRE (wfsAD, punto «Entrance» de CL SAN ISIDORO 10), parcela (wfsCP), edificio (wfsBU) y Consulta_DNPLOC / Consulta_RCCOOR, 2026-12-01; ortofoto PNOA (© IGN, CC BY 4.0); cota del MDT05 del IGN (CC BY 4.0). Comprobación en MUNDO.md, «Los dos portales».",
+  "nombre": "San Isidoro 10",
+  "direccion": "Calle San Isidoro, 10 · Oviedo",
+  "que_es": "el portal (punto de acceso de la dirección en el Catastro, en el lindero de la calle)",
+  "rumbo_fachada": 88,
+  "fachada_hacia": "este",
+  "portal_a_lindero_m": 0.9,
+  "plantas_sobre_rasante": 3,
+  "huella_m2": 132,
+  "parcela": {
+   "rc": "9750309TP6095S",
+   "m2": 319,
+   "centro": [
+    43.361068,
+    -5.843045
+   ],
+   "anillo": [
+    [
+     43.361128,
+     -5.843131
+    ],
+    [
+     43.361136,
+     -5.843131
+    ],
+    [
+     43.361154,
+     -5.843131
+    ],
+    [
+     43.361153,
+     -5.843106
+    ],
+    [
+     43.361137,
+     -5.843104
+    ],
+    [
+     43.361144,
+     -5.843037
+    ],
+    [
+     43.361154,
+     -5.842937
+    ],
+    [
+     43.361156,
+     -5.842925
+    ],
+    [
+     43.36101,
+     -5.842917
+    ],
+    [
+     43.361009,
+     -5.84293
+    ],
+    [
+     43.361001,
+     -5.843022
+    ],
+    [
+     43.361001,
+     -5.843023
+    ],
+    [
+     43.361001,
+     -5.84303
+    ],
+    [
+     43.360999,
+     -5.843057
+    ],
+    [
+     43.360999,
+     -5.843057
+    ],
+    [
+     43.360989,
+     -5.843122
+    ],
+    [
+     43.361,
+     -5.843122
+    ],
+    [
+     43.360999,
+     -5.843145
+    ],
+    [
+     43.360999,
+     -5.843149
+    ],
+    [
+     43.360999,
+     -5.843157
+    ],
+    [
+     43.360998,
+     -5.843186
+    ],
+    [
+     43.360998,
+     -5.843188
+    ],
+    [
+     43.360998,
+     -5.843196
+    ],
+    [
+     43.361044,
+     -5.843197
+    ],
+    [
+     43.361073,
+     -5.843199
+    ],
+    [
+     43.361071,
+     -5.843172
+    ],
+    [
+     43.36107,
+     -5.843154
+    ],
+    [
+     43.361068,
+     -5.843131
+    ],
+    [
+     43.361128,
+     -5.843131
+    ]
+   ]
+  },
+  "partes": [
+   {
+    "id": "9750309TP6095S_part1",
+    "pisos": 3,
+    "bajo": 0,
+    "anillo": [
+     [
+      43.361001,
+      -5.843018
+     ],
+     [
+      43.361145,
+      -5.843026
+     ],
+     [
+      43.361153,
+      -5.842951
+     ],
+     [
+      43.361008,
+      -5.842943
+     ],
+     [
+      43.361001,
+      -5.843018
+     ]
+    ]
+   },
+   {
+    "id": "9750309TP6095S_part2",
+    "pisos": 2,
+    "bajo": 0,
+    "anillo": [
+     [
+      43.361008,
+      -5.842943
+     ],
+     [
+      43.361153,
+      -5.842951
+     ],
+     [
+      43.361154,
+      -5.842937
+     ],
+     [
+      43.361156,
+      -5.842925
+     ],
+     [
+      43.36101,
+      -5.842917
+     ],
+     [
+      43.361009,
+      -5.84293
+     ],
+     [
+      43.361008,
+      -5.842943
+     ]
+    ]
+   }
+  ],
+  "catastroFicha": {
+   "rc": "9750309TP6095S",
+   "direccionCatastro": "CL SAN ISIDORO 10 33003 OVIEDO (ASTURIAS)",
+   "uso": "Ocio y Hosteleria",
+   "m2Construidos": 494,
+   "ano": 2020,
+   "codigoPostalCatastro": "33003",
+   "plantas": [
+    {
+     "uso": "Hotelero",
+     "planta": "00",
+     "m2": 132
+    },
+    {
+     "uso": "Hotelero",
+     "planta": "01",
+     "m2": 132
+    },
+    {
+     "uso": "Hotelero",
+     "planta": "02",
+     "m2": 132
+    },
+    {
+     "uso": "Hotelero",
+     "planta": "03",
+     "m2": 98
+    }
+   ]
+  },
+  "partida": {
+   "lat": 43.36122,
+   "lon": -5.8429,
+   "de": "la calle en OpenStreetMap (número sin situar)",
+   "parcela_catastro": null,
+   "a_metros_del_portal": 13.9
+  },
+  "vecinos_misma_calle": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "10",
+   "12",
+   "14",
+   "18",
+   "20",
+   "22"
+  ],
+  "sin_edificar": {
+   "m2": 186,
+   "centro": [
+    43.361061,
+    -5.843097
+   ]
+  },
+  "plantas_maqueta": {
+   "9750309TP6095S_part1": 4,
+   "9750309TP6095S_part2": 3
+  },
+  "nota": "El portal da a la calle San Isidoro (fachada al este). El Catastro da 3 plantas sobre rasante a la parte principal, pero su callejero tiene planta baja, 1.ª, 2.ª y 3.ª (la 3.ª de 98 m², la superficie de esa parte): son 4 niveles, el último bajo cubierta (sus 301 y 302, «última planta»). En la maqueta: 4 niveles la parte principal y 3 la franja de la calle (02 = 132 m² = las dos partes). Detrás (al oeste) queda la parte de la parcela sin edificar: el jardín (186 m², césped y árboles en la ortofoto). Código postal: el Catastro dice 33003 y su web 33009 → por confirmar. La coordenada de OSM de DATOS (la calle) cae a 13,9 m del portal."
+ },
+ "entre_portales_linea_recta_m": 225,
+ "licencias": "Catastro: © Dirección General del Catastro (reutilización libre con cita de la fuente). Ortofoto PNOA y MDT05: © Instituto Geográfico Nacional, CC BY 4.0."
+}

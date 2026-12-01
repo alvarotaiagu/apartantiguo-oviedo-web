@@ -1,0 +1,94 @@
+/* Apartantiguo · «El Antiguo en maqueta» · variables y base.
+   Contrato con Mundo 3D: estas variables las define la Web y Mundo SOLO las lee (--fondo, --superficie, --texto,
+   --texto-suave, --marca, --piedra, --galeria, --cobalto, --acento, --linea, --letra-titular, --letra-texto,
+   --letra-cifras). Las capas oscuras (.verde: el pie y el menú móvil) redefinen dentro las de texto.
+   La marca es SU LOGO: el verde botella #334D2A, medido en ref/origen/logo-apartantiguo.jpg (scripts/marca.py). La maqueta
+   es de escayola: fondo blanco roto frío, sin crema. De sus portales: la piedra arenisca dorada (solo filetes y superficies),
+   las galerías blancas de la plaza del Riego y el azul cobalto de sus paredes de acento (segundo acento, sobrio).
+   Contraste comprobado con scripts/paleta.mjs (WCAG y APCA): ningún texto se apaga con opacidad. */
+:root {
+  --fondo: #EEEFEA;            /* escayola: el fondo de la página y de la maqueta */
+  --fondo-2: #E3E5DE;          /* la base de la maqueta, un punto más oscura */
+  --superficie: #F9F9F6;       /* cartelas, campos */
+  --galeria: #FBFBF8;          /* el blanco de las galerías de la plaza del Riego */
+  --texto: #18211A;            /* el verde del logo llevado casi a negro */
+  --texto-suave: #4A544C;
+  --marca: #334D2A;            /* el verde botella del logo (medido) */
+  --marca-hondo: #26391F;
+  --marca-texto: #2E4526;      /* el verde como texto sobre lo claro */
+  --acento: #334D2A;           /* botón principal: el verde del logo con texto escayola */
+  --acento-fuerte: #22341C;
+  --acento-texto: #2E4526;     /* enlaces */
+  --sobre-acento: #F4F4F0;
+  --piedra: #C2A46C;           /* la arenisca dorada de los portales: filetes y superficies, nunca texto */
+  --piedra-texto: #6A5630;     /* la arenisca oscurecida, para «por confirmar» y notas */
+  --cobalto: #24449A;          /* el azul de sus paredes de acento: segundo acento, sobrio */
+  --foco: #334D2A;
+  --linea: #CDD1C8;
+  --linea-fuerte: #7B8379;
+  --canto: #D5D8CF;            /* el canto de la maqueta: el borde grueso bajo cada cartela */
+
+  --letra-titular: "Instrument Sans", "Instrument reserva", Arial, sans-serif;
+  --letra-texto: "Instrument Sans", "Instrument reserva", Arial, sans-serif;
+  --letra-cifras: "Instrument Sans", "Instrument reserva", Arial, sans-serif;
+  --ancho-tit: 86%;            /* titulares y rótulos estrechos, como los de un plano */
+  --cabecera: 64px;
+  --margen: clamp(16px, 4vw, 56px);
+  --env: min(1240px, calc(100vw - 2 * var(--margen)));
+  --radio: 0;                  /* una sola escala: el canto vivo de una maqueta cortada (botones, cartelas, campos) */
+  --curva: cubic-bezier(.2, .8, .2, 1);
+  color-scheme: light;
+}
+/* el verde del logo: el pie y el menú móvil */
+.verde {
+  --fondo: #334D2A;
+  --fondo-2: #2B4223;
+  --superficie: #3B5732;
+  --texto: #F4F4F0;
+  --texto-suave: #D5DCCF;
+  --marca-texto: #E4EBDD;
+  --acento: #F4F4F0;           /* botón sobre el verde: escayola con texto verde */
+  --acento-fuerte: #FFFFFF;
+  --acento-texto: #F4F4F0;
+  --sobre-acento: #26391F;
+  --piedra-texto: #E3D3AE;
+  --foco: #F4F4F0;
+  --linea: #5A7350;
+  --linea-fuerte: #A9B8A0;
+  color-scheme: dark;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; overflow-x: clip; scroll-padding-top: calc(var(--cabecera) + 8px); }
+body {
+  margin: 0; background: var(--fondo); color: var(--texto);
+  font: 400 1.0625rem/1.6 var(--letra-texto); font-stretch: 100%;
+  font-feature-settings: "kern", "liga";
+  overflow-x: clip;
+}
+img, svg, video, canvas { display: block; max-width: 100%; }
+img { height: auto; }
+picture { display: block; }
+h1, h2, h3, h4 { margin: 0; font-family: var(--letra-titular); font-stretch: var(--ancho-tit); font-weight: 600; line-height: 1.05; letter-spacing: -.015em; text-wrap: balance; }
+p { margin: 0 0 1em; text-wrap: pretty; }
+a { color: var(--acento-texto); text-underline-offset: .2em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+ul, ol { margin: 0; padding: 0; }
+.cifra { font-family: var(--letra-cifras); font-variant-numeric: tabular-nums lining-nums; }
+.vh { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.env { width: var(--env); margin-inline: auto; }
+[hidden] { display: none !important; }
+.ico { width: 24px; height: 24px; fill: currentColor; flex: none; }
+.sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
+.pc { color: var(--piedra-texto); font-style: italic; }
+
+/* el foco del teclado: contorno de 2 px en el color del foco y, encima, las cuatro escuadras (#foco, lo coloca main.js) */
+:focus-visible { outline: 2px solid var(--foco); outline-offset: 4px; }
+.saltar { position: absolute; left: 12px; top: -60px; z-index: 60; background: var(--texto); color: var(--fondo); padding: 10px 16px; }
+.saltar:focus { top: 12px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: 0s !important; transition-delay: 0s !important; scroll-behavior: auto !important; }
+}

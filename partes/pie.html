@@ -1,0 +1,65 @@
+<!-- ============ pie: registros, los dos teléfonos, correo, redes y el logo original pequeño (en su pastilla de escayola,
+     tal cual). Encima, la maqueta se queda terminada (parada 7). ============ -->
+<footer class="pie verde" id="pie">
+  <div class="env pie__in">
+    <div class="pie__marca">
+      <span class="pie__logo"><img src="marca/logo-original.webp" width="{{logo_w}}" height="{{logo_h}}" alt="Logo de Apartantiguo: dos A unidas por un arco, en verde botella" loading="lazy"></span>
+      <p class="pie__nombre">Apartantiguo</p>
+      <p class="pie__lema">«{{lema}}»</p>
+    </div>
+    <div class="pie__cols">
+      <div>
+        <h2 class="pie__h">Altamirano, 13</h2>
+        <p>{{cp_alt}}<br>Turismo de Asturias: <span class="cifra">{{reg_alt}}</span></p>
+      </div>
+      <div>
+        <h2 class="pie__h">San Isidoro, 10</h2>
+        <p>Oviedo<br>Registro: <span class="cifra">{{reg_si}}</span> <span class="pc">(por confirmar)</span></p>
+      </div>
+      <div>
+        <h2 class="pie__h">Reservas</h2>
+        <p><a href="tel:{{tel}}">{{tel_texto}}</a><br><a href="tel:{{tel2}}">{{tel2_texto}}</a><br><a href="mailto:{{correo}}">{{correo}}</a></p>
+      </div>
+      <div>
+        <h2 class="pie__h">Síguelos</h2>
+        <p class="pie__redes"><a href="{{facebook}}" target="_blank" rel="noopener">${I:facebook}Facebook</a><a href="{{instagram}}" target="_blank" rel="noopener">${I:instagram}Instagram</a></p>
+      </div>
+    </div>
+    <div class="pie__legal">
+      <nav aria-label="Legal"><a href="aviso-legal.html">Aviso legal</a><a href="privacidad.html">Privacidad</a><a href="cookies.html">Cookies</a><a href="accesibilidad.html">Accesibilidad</a><button type="button" id="abrir-cookies">Preferencias de cookies</button></nav>
+      <p>{{titular}} · NIF {{cif}} <span class="pc">(por confirmar con el titular)</span>. Fotos: las de su web. Edificios: Dirección General del Catastro. Relieve y ortofoto: © IGN (CC BY 4.0). Calles, sitios y rutas: © colaboradores de OpenStreetMap (ODbL), OSRM.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="cookies" id="cookies" role="region" aria-label="Aviso de cookies" hidden>
+  <p>Esta web no usa cookies de análisis ni de publicidad: solo guarda que has visto este aviso. Su motor de reservas (con Google Analytics), el recorrido virtual y el mapa de Google solo se cargan si los pides. <a href="cookies.html">Más información</a></p>
+  <div class="cookies__acc">
+    <button class="btn btn--marca" type="button" id="ck-si">Entendido</button>
+    <button class="btn btn--linea" type="button" id="ck-no">Solo lo necesario</button>
+  </div>
+</div>
+
+<!-- el visor de fotos: se abre por el NOMBRE de la foto, no por su puesto (checklist 11). Nunca amplía una foto. -->
+<dialog class="visor" id="visor" aria-labelledby="visor-tit">
+  <div class="visor__in">
+    <p class="visor__tit" id="visor-tit">Fotos</p>
+    <figure class="visor__fig"><img id="visor-img" alt="" decoding="async"><figcaption id="visor-pie"></figcaption></figure>
+    <button class="visor__btn visor__ant" type="button" id="visor-ant" aria-label="Foto anterior"><svg class="ico" width="24" height="24" aria-hidden="true"><use href="#i-flecha-izq" width="24" height="24"/></svg></button>
+    <button class="visor__btn visor__sig" type="button" id="visor-sig" aria-label="Foto siguiente"><svg class="ico" width="24" height="24" aria-hidden="true"><use href="#i-flecha-der" width="24" height="24"/></svg></button>
+    <p class="visor__cuenta cifra" id="visor-cuenta" aria-live="polite"></p>
+    <button class="visor__cerrar" type="button" id="visor-cerrar"><svg class="ico" width="22" height="22" aria-hidden="true"><use href="#i-cerrar" width="22" height="22"/></svg><span>Cerrar</span></button>
+  </div>
+</dialog>
+
+<!-- el foco del teclado con la forma del motivo (PLIEGO §5 bis): las cuatro escuadras con que se marca una pieza en una
+     maqueta. Lo coloca js/main.js sobre lo enfocado; el contorno del CSS queda debajo por si este no llega. -->
+<div class="foco" id="foco" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+<!-- MANDO DE MAQUETA (no viaja al cliente): solo con ?revision -->
+<div class="mando" id="mando" role="group" aria-label="Dos versiones de la misma web" data-foco="claro" hidden>
+  <span class="mando__eti">Versión</span>
+  <button type="button" data-densidad="antiguo" aria-pressed="true">Antiguo</button>
+  <button type="button" data-densidad="sobria" aria-pressed="false">Sobria</button>
+</div>
+<!-- fin del MANDO DE MAQUETA -->

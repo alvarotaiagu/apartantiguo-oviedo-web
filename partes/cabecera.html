@@ -1,0 +1,27 @@
+<!-- cabecera: el logo ORIGINAL tal cual y pequeño (marca/logo-original.webp), el nombre y «Ver fechas» -->
+<header class="cab" id="cab">
+  <div class="cab__in">
+    <a class="cab__marca" href="#inicio" aria-label="{{nombre}}, al principio"><img src="marca/logo-original.webp" width="{{logo_w}}" height="{{logo_h}}" alt=""><span class="cab__nombre">Apartantiguo</span></a>
+    <nav class="cab__nav" aria-label="Secciones">
+      <a href="#altamirano">Altamirano</a>
+      <a href="#san-isidoro">San Isidoro</a>
+      <a href="#equipamiento">Lo que tienen</a>
+      <a href="#cerca">A un paso</a>
+      <a href="#llegar">Llegar</a>
+    </nav>
+    <a class="btn btn--marca cab__cta" href="#reservar">Ver fechas</a>
+    <button class="cab__menu" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu-movil"><span class="cab__menu-raya" aria-hidden="true"></span><span class="vh">Menú</span></button>
+  </div>
+</header>
+<div class="menu-movil" id="menu-movil" aria-hidden="true">
+  <nav aria-label="Secciones (móvil)">
+    <a href="#casas">Las dos casas</a>
+    <a href="#altamirano">Altamirano, 13</a>
+    <a href="#san-isidoro">San Isidoro, 10</a>
+    <a href="#equipamiento">Lo que tienen</a>
+    <a href="#cerca">A un paso</a>
+    <a href="#reservar">Reservar</a>
+    <a href="#llegar">Llegar</a>
+  </nav>
+  <p class="menu-movil__tel"><a href="tel:{{tel}}">{{tel_texto}}</a> · <a href="mailto:{{correo}}">{{correo}}</a></p>
+</div>

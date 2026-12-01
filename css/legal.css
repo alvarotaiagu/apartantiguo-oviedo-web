@@ -1,0 +1,27 @@
+/* Apartantiguo · legales y 404 (las variables, en css/base.css) */
+.legal-cab { background: var(--fondo); color: var(--texto); border-bottom: 1px solid var(--linea); }
+.legal-cab .env { display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 72px; flex-wrap: wrap; }
+.legal-marca { display: flex; align-items: center; gap: 12px; color: var(--marca-texto); text-decoration: none; font: 600 1.25rem/1 var(--letra-titular); font-stretch: 84%; }
+.legal-marca img { width: 58px; height: auto; }
+.volver { color: var(--acento-texto); }
+.legal { padding: clamp(40px, 7vw, 88px) 0; }
+.legal .env { max-width: 760px; }
+.legal h1 { font-size: clamp(2rem, 5vw, 3.2rem); margin-bottom: 1.4rem; }
+.legal h2 { font-size: 1.3rem; margin: 2rem 0 .7rem; }
+.legal dl { display: grid; grid-template-columns: minmax(120px, max-content) 1fr; gap: 6px 18px; margin: 1rem 0; }
+.legal dt { color: var(--texto-suave); }
+.legal dd { margin: 0; overflow-wrap: anywhere; }
+.legal ul { padding-left: 1.2em; display: grid; gap: 8px; }
+.aviso { padding: 12px 14px; border-left: 4px solid var(--marca); background: var(--superficie); }
+.legal-pie { padding: 24px 0 40px; border-top: 1px solid var(--linea); }
+.legal-pie .env { display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: .9rem; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: .7em 1.35em; font-weight: 600; text-decoration: none; }
+.btn--marca { background: var(--acento); color: var(--sobre-acento); box-shadow: 0 3px 0 var(--marca-hondo); }
+.btn--marca:hover { background: var(--acento-fuerte); }
+@media (max-width: 499px) { .legal dl { grid-template-columns: 1fr; gap: 0; } .legal dd { margin-bottom: .6rem; } }
+/* el 404: una cartela de maqueta, con su canto */
+.no-hay { min-height: 100svh; margin: 0; display: grid; place-items: center; background: var(--fondo); color: var(--texto); }
+.no { width: min(620px, calc(100vw - 32px)); padding: 48px 0; display: grid; gap: 28px; }
+.no__cartela { background: var(--superficie); border: 1px solid var(--linea); box-shadow: 0 7px 0 -1px var(--canto), 0 7px 0 0 var(--linea); padding: clamp(24px, 5vw, 44px); }
+.no h1 { font-size: clamp(2.2rem, 7vw, 3.6rem); letter-spacing: -.02em; margin-bottom: 1rem; }
+.no p { color: var(--texto-suave); }

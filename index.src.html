@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Propuesta de web para Apartantiguo (Altamirano, 13 y San Isidoro, 10 · Oviedo). No la han encargado: maqueta local,
+     sin publicar. Se edita este *.src.html; index.html lo genera construir.mjs. -->
+<title>Apartantiguo · Dieciséis apartamentos en el Oviedo Antiguo</title>
+<meta name="description" content="Apartantiguo: dieciséis apartamentos turísticos en dos edificios del casco antiguo de Oviedo, Altamirano (plaza del General Riego) y San Isidoro (con jardín). Reserva en su motor.">
+<meta property="og:title" content="Apartantiguo · El Antiguo en maqueta">
+<meta property="og:description" content="Dieciséis apartamentos en dos edificios del Oviedo Antiguo: Altamirano, en la plaza del General Riego, y San Isidoro, con jardín.">
+<!--parte:partes/cabeza.html-->
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<!--parte:partes/iconos.html-->
+<!--parte:partes/cabecera.html-->
+
+<main id="contenido">
+
+  <!-- EL MUNDO (agente Mundo 3D): el hueco fijo detrás del contenido. El respaldo inicial es de la Web (un bloque verde
+       liso con el nombre); Mundo lo sustituye por su plan B SVG y su póster, y monta el 3D si el aparato puede.
+       Contrato: window.Antiguo.mundo.montar(el, { movimiento, densidad, webgl, ligera }) → { destruir() }. -->
+  <div data-modulo="mundo" class="mundo" id="mundo">
+    <div class="mundo__respaldo"><p class="mundo__nombre">Apartantiguo</p></div>
+  </div>
+  <!-- «Ver en 3D» / «Ver plano»: siempre a la vista (js/main.js vuelve a montar el mundo con webgl sí o no) -->
+  <button class="vista" id="vista" type="button" aria-controls="mundo" hidden>${I:plano}<span>Ver plano</span></button>
+
+  <!-- 0 · PORTADA: alta sobre el Antiguo, la Catedral de referencia; la ciudad se levanta de su plano. El nombre manda.
+       El texto, abajo a la izquierda: no tapa sus dos edificios. -->
+  <section class="portada" id="inicio" aria-labelledby="t-portada">
+    <i class="punto" data-parada="0" aria-hidden="true"></i>
+    <div class="portada__in">
+      <h1 class="portada__h" id="t-portada"><span class="portada__nombre"><img class="portada__logo" src="marca/logo-original.webp" width="{{logo_w}}" height="{{logo_h}}" alt="">Apartantiguo</span> <span class="portada__tit">Dieciséis apartamentos en el Oviedo Antiguo</span></h1>
+      <p class="portada__sub">En dos edificios del casco histórico: Altamirano, en la plaza del General Riego, y San Isidoro, con jardín.</p>
+      <p class="portada__acc"><a class="btn btn--marca" href="#reservar">Ver fechas</a><a class="btn btn--linea" href="tel:{{tel}}" aria-label="Llamar al {{tel_texto}}">${I:tel}Llamar</a></p>
+    </div>
+  </section>
+
+  <!-- 0 → 1 · DESCENSO: la cámara baja de la Catedral a la plaza del General Riego y sus dos edificios se tiñen de verde -->
+  <section class="descenso" aria-label="Bajando a sus dos edificios">
+    <p class="rotulo rotulo--1"><span>Desde la Catedral, calle abajo, hasta la plaza del General Riego.</span></p>
+    <p class="rotulo rotulo--2"><span>Entre todos los tejados del Antiguo, dos son suyos: los verdes.</span></p>
+  </section>
+
+  <!-- 1 · LAS DOS CASAS: encuadra los dos edificios y la distancia a pie entre ellos -->
+  <section class="casas" id="casas" aria-labelledby="t-casas">
+    <div class="casas__in">
+      <i class="punto" data-parada="1" aria-hidden="true"></i>
+      <h2 class="sec-tit" id="t-casas">Dos edificios, un paseo corto</h2>
+<!--cifras-casas-->
+      <ul class="casas__dos">
+        <li><a href="#altamirano"><b>Altamirano, 13</b><span>En la esquina de la plaza del General Riego. Ocho apartamentos con nombre propio.</span></a></li>
+        <li><a href="#san-isidoro"><b>San Isidoro, 10</b><span>Un edificio renovado con jardín. Ocho apartamentos numerados.</span></a></li>
+      </ul>
+      <p class="casas__ruta"><a href="{{ruta_entre}}" target="_blank" rel="noopener">${I:pie}La ruta a pie entre los dos portales (Google Maps)</a></p>
+    </div>
+  </section>
+
+  <!-- 2 · ALTAMIRANO: la esquina de la plaza del General Riego (galerías) -->
+  <section class="edificio edificio--alt" id="altamirano" aria-labelledby="t-alt">
+    <div class="edificio__hoja cartela">
+      <i class="punto" data-parada="2" aria-hidden="true"></i>
+      <h2 class="sec-tit" id="t-alt">Altamirano, 13</h2>
+      <p class="edificio__lede">En la esquina de la plaza del General Riego, con galerías blancas acristaladas. Sus balconadas dan al Edificio de la Antigua Universidad, al jardín del Palacio de Malleza Toreno y a la calle Altamirano.</p>
+      <figure class="edificio__foto"><img data-foto="altamirano-fachada" data-sizes="(max-width: 759px) 100vw, 640px"></figure>
+      <div class="edificio__datos">
+        <dl class="edificio__cifras">
+          <div><dt>Apartamentos</dt><dd class="cifra">8</dd></div>
+          <div><dt>Plazas</dt><dd><span class="cifra">{{plazas_alt}}</span><small>Turismo de Asturias</small></dd></div>
+          <div><dt>Inaugurados</dt><dd><span>{{inaugurado}}</span></dd></div>
+        </dl>
+        <figure class="edificio__portal"><img data-foto="portal-altamirano" data-sizes="160px"><figcaption>El portal: marco verde y el número 13.</figcaption></figure>
+      </div>
+      <p class="edificio__nota">Registro de Turismo de Asturias <span class="cifra">{{reg_alt}}</span>: apartamentos turísticos de dos llaves, abiertos todo el año.</p>
+    </div>
+  </section>
+
+  <!-- 2.1 … 2.5 · SUS APARTAMENTOS: la cámara vuela a la plaza o calle que se llama como cada pareja y vuelve; cada panel con
+       su carácter (no tarjetas iguales), su galería por estancias y «Ver fechas». El orden: el de data/mundo-sitios.json. -->
+  <div class="aptos" id="apartamentos-altamirano">
+<!--aptos-->
+  </div>
+
+  <!-- 3 · SAN ISIDORO: va a San Isidoro; el jardín en verde -->
+  <section class="edificio edificio--si" id="san-isidoro" aria-labelledby="t-si">
+    <div class="edificio__hoja cartela">
+      <i class="punto" data-parada="3" aria-hidden="true"></i>
+      <h2 class="sec-tit" id="t-si">San Isidoro, 10</h2>
+      <p class="edificio__lede">«Un edificio histórico completamente renovado y actualizado», dicen ellos. Detrás, el jardín para los huéspedes: césped, mesas, caminos de piedra y el muro antiguo.</p>
+      <figure class="edificio__foto edificio__foto--jardin"><img data-foto="jardin" data-sizes="(max-width: 759px) 100vw, 640px"></figure>
+      <div class="edificio__datos">
+        <dl class="edificio__cifras">
+          <div><dt>Apartamentos</dt><dd class="cifra">8</dd></div>
+          <div><dt>Plazas</dt><dd><span class="cifra">45</span><small>máximos de su web</small></dd></div>
+          <div><dt>Jardín</dt><dd><span>común</span><small>con terrazas de los bajos</small></dd></div>
+        </dl>
+        <figure class="edificio__portal"><img data-foto="portal-san-isidoro" data-sizes="160px"><figcaption>El portal: arco de piedra y el 10 tallado.</figcaption></figure>
+      </div>
+      <p class="edificio__nota">No hay todavía una foto de la fachada a la calle. Registro <span class="cifra">{{reg_si}}</span> <span class="pc">(por confirmar)</span>.</p>
+      <div class="tipos">
+<!--tipos-si-->
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 · LO QUE TIENEN: una hoja tapa el mundo, que se queda quieto y NO pinta (dos marcadores 4 seguidos) -->
+  <section class="hoja" id="equipamiento" aria-labelledby="t-equipo">
+    <i class="punto" data-parada="4" aria-hidden="true"></i>
+    <div class="hoja__in">
+      <!-- MANDO DE MAQUETA: la tabla de «Sobria» -->
+<!--vistazo-->
+      <!-- fin del MANDO DE MAQUETA -->
+      <div class="env">
+        <h2 class="sec-tit" id="t-equipo">Lo que tienen todos</h2>
+        <p class="hoja__lede">«Todos nuestros apartamentos disponen de cocina completa, con lavaplatos, lavadora y nevera. ¡Y cafetera!» Es la lista de su web, la misma para los dieciséis.</p>
+        <div class="ficha">
+          <section class="ficha__g" aria-labelledby="f-cocina">
+            <h3 id="f-cocina">La cocina</h3>
+            <ul>
+              <li>${I:induccion}<span><b>Cocina completa</b>con placa de inducción</span></li>
+              <li>${I:lavavajillas}<span><b>Lavavajillas</b>y nevera</span></li>
+              <li>${I:microondas}<span><b>Horno microondas</b>y tostadora</span></li>
+              <li>${I:cafe}<span><b>Cafetera y tetera</b>también exprimidor y batidora</span></li>
+              <li>${I:menaje}<span><b>Menaje completo</b>utensilios de cocina y de limpieza</span></li>
+            </ul>
+          </section>
+          <section class="ficha__g" aria-labelledby="f-estar">
+            <h3 id="f-estar">Dormir y estar</h3>
+            <ul>
+              <li>${I:cama}<span><b>Ropa de cama</b>y mantas de repuesto</span></li>
+              <li>${I:sofa}<span><b>Sofá cama</b>en el salón comedor, con su mesa</span></li>
+              <li>${I:clima}<span><b>Aire acondicionado</b>y calefacción</span></li>
+              <li>${I:wifi}<span><b>Wifi gratuita</b>y televisión plana</span></li>
+              <li>${I:armario}<span><b>Armario</b>en todos</span></li>
+            </ul>
+          </section>
+          <section class="ficha__g" aria-labelledby="f-bano">
+            <h3 id="f-bano">El baño y la ropa</h3>
+            <ul>
+              <li>${I:toalla}<span><b>Toallas</b>y gel de aseo</span></li>
+              <li>${I:secador}<span><b>Secador de pelo</b>y espejo antivaho</span></li>
+              <li>${I:ducha}<span><b>Ducha higiénica</b>en el baño</span></li>
+              <li>${I:lavadora}<span><b>Lavadora</b>y tendedero portátil</span></li>
+              <li>${I:plancha}<span><b>Plancha</b>y tabla de planchar</span></li>
+            </ul>
+          </section>
+          <section class="ficha__g ficha__g--edificio" aria-labelledby="f-edificio">
+            <h3 id="f-edificio">La llegada</h3>
+            <ul>
+              <li>${I:llave}<span><b>Entrada privada</b>a cada apartamento</span></li>
+              <li>${I:ascensor}<span><b>Ascensor</b>a los pisos de arriba <span class="pc">(confirmar en los dos edificios)</span></span></li>
+              <li>${I:nino}<span><b>Cuna de viaje y trona</b>bajo petición</span></li>
+            </ul>
+          </section>
+        </div>
+        <div class="condiciones" aria-labelledby="t-cond">
+          <h3 class="condiciones__tit" id="t-cond">Condiciones</h3>
+          <dl class="condiciones__l">
+            <div><dt>Entrada y salida</dt><dd><span class="pc">por confirmar</span></dd></div>
+            <div><dt>Estancia mínima</dt><dd><span class="pc">por confirmar</span></dd></div>
+            <div><dt>Cancelación</dt><dd><span class="pc">por confirmar</span><small>en su motor salen las de cada tarifa</small></dd></div>
+            <div><dt>Mascotas</dt><dd><span class="pc">por confirmar</span></dd></div>
+            <div><dt>Aparcamiento</dt><dd><span class="pc">descuento en un parking cercano: por confirmar</span><small>lo cita una opinión de su motor</small></dd></div>
+          </dl>
+        </div>
+        <div class="recorrido" id="recorrido">
+          <p class="recorrido__p">${I:cubo}<span>Tienen un recorrido virtual de uno de los apartamentos (Matterport). Se carga solo si lo pides, porque es de un tercero.</span></p>
+          <p class="recorrido__acc"><button type="button" class="btn btn--linea" id="recorrido-btn">Abrir el recorrido virtual</button></p>
+        </div>
+      </div>
+    </div>
+    <i class="punto punto--fin" data-parada="4" aria-hidden="true"></i>
+  </section>
+
+  <!-- 5 · A UN PASO: la cámara sube; al tocar un sitio, se marca su manzana y su etiqueta con minutos (antiguo:sitio) -->
+  <section class="cerca" id="cerca" aria-labelledby="t-cerca">
+    <div class="cerca__hoja cartela">
+      <i class="punto" data-parada="5" aria-hidden="true"></i>
+      <h2 class="sec-tit" id="t-cerca">A un paso</h2>
+      <p class="cerca__lede">El casco antiguo se recorre andando. Estos son los minutos desde cada portal; toca un sitio y la maqueta lo señala.</p>
+<!--cerca-->
+    </div>
+  </section>
+
+  <!-- 6 · RESERVAR: su motor real (FNS Booking) en iframe, solo al pedirlo. La cámara se queda arriba con sus dos edificios. -->
+  <section class="reservar" id="reservar" aria-labelledby="t-reservar">
+    <div class="reservar__hoja cartela">
+      <i class="punto" data-parada="6" aria-hidden="true"></i>
+      <div class="reservar__cab">
+        <h2 class="sec-tit" id="t-reservar">Reservar</h2>
+        <p class="reservar__lede">En su motor, desde <b class="cifra">{{desde}} €</b> la noche: lo más barato que enseñaba su calendario de tarifas el {{desde_fecha}}, para los primeros días de diciembre. El precio cambia con las fechas y el apartamento.</p>
+      </div>
+      <div class="reserva" data-modulo="reserva">
+        <form class="busca" id="busca" novalidate>
+          <fieldset class="busca__fechas">
+            <legend>Fechas</legend>
+            <p class="busca__elegidas"><span><small>Llegada</small><b data-fecha="entrada">Elige día</b></span><span><small>Salida</small><b data-fecha="salida">Elige día</b></span><span class="busca__noches" data-noches></span></p>
+            <div class="cal" id="cal"><p class="cal__sin">El calendario necesita JavaScript. Puedes abrir <a href="{{motor}}" target="_blank" rel="noopener">su motor en otra pestaña</a>.</p></div>
+            <p class="busca__resumen" data-resumen aria-live="polite">Elige el día de llegada.</p>
+          </fieldset>
+          <fieldset class="busca__gente">
+            <legend>Dónde y quiénes</legend>
+            <div class="busca__edificio" role="radiogroup" aria-label="Edificio">
+              <label><input type="radio" name="edificio" value="altamirano" checked><span><b>Altamirano</b><small>en su motor</small></span></label>
+              <label><input type="radio" name="edificio" value="san-isidoro"><span><b>San Isidoro</b><small>por teléfono o correo</small></span></label>
+            </div>
+            <label class="busca__tipo"><span>Apartamento</span><select name="tipo" id="busca-tipo"><option value="">Cualquiera</option></select></label>
+            <div class="paso" data-paso="adultos"><span class="paso__eti" id="eti-adultos">Adultos</span><button type="button" data-acc="menos" aria-label="Un adulto menos">${I:menos}</button><output class="cifra" data-valor aria-labelledby="eti-adultos">2</output><button type="button" data-acc="mas" aria-label="Un adulto más">${I:mas}</button></div>
+            <div class="paso" data-paso="ninos"><span class="paso__eti" id="eti-ninos">Niños</span><button type="button" data-acc="menos" aria-label="Un niño menos">${I:menos}</button><output class="cifra" data-valor aria-labelledby="eti-ninos">0</output><button type="button" data-acc="mas" aria-label="Un niño más">${I:mas}</button></div>
+            <p class="busca__pista" data-pista></p>
+          </fieldset>
+          <p class="busca__acc"><button class="btn btn--marca" type="submit">Buscar en su motor</button><button class="btn btn--linea" type="button" id="motor-sin-fechas">Abrir su motor sin fechas</button></p>
+          <p class="busca__aviso">${I:info}<span>Es el motor de reservas real de Apartantiguo: las reservas que se hagan aquí son de verdad. Se carga solo al pulsar, porque lleva Google Analytics y sus cookies.</span></p>
+        </form>
+        <div class="motor" id="motor">
+          <p class="motor__estado" id="motor-estado" aria-live="polite">Su motor aparecerá aquí con tu búsqueda.</p>
+          <div class="motor__vacio" id="motor-vacio">${I:calendario}<p>Elige fechas y pulsa «Buscar en su motor».</p></div>
+          <div class="motor__si" id="motor-si" hidden>
+            <p><b>San Isidoro no está en su motor de reservas</b> (solo lleva Altamirano). Pide estas fechas por teléfono o por correo: el mensaje ya las lleva escritas.</p>
+            <p class="motor__si-acc"><a class="btn btn--marca" id="si-tel" href="tel:{{tel}}">${I:tel}Llamar al {{tel_texto}}</a><a class="btn btn--linea" id="si-correo" href="mailto:{{correo}}">${I:correo}Escribir un correo</a></p>
+          </div>
+          <p class="motor__fuera"><a class="btn btn--linea" id="motor-fuera" href="{{motor}}" target="_blank" rel="noopener">${I:fuera}Abrir en pestaña nueva</a></p>
+        </div>
+      </div>
+      <div class="alternativa">
+        <h3>¿Prefieres hablar con ellos?</h3>
+        <p>Si ya has elegido fechas, el correo las lleva escritas.</p>
+        <p class="alternativa__acc">
+          <a class="btn btn--linea" href="tel:{{tel}}" data-contacto="tel">${I:tel}{{tel_texto}}</a>
+          <a class="btn btn--linea" href="tel:{{tel2}}" data-contacto="tel2">${I:tel}{{tel2_texto}}</a>
+          <a class="btn btn--linea" href="mailto:{{correo}}" data-contacto="correo">${I:correo}{{correo}}</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7 · LLEGAR Y CONTACTO: la maqueta se queda quieta, terminada, con sus dos edificios señalados -->
+  <section class="llegar" id="llegar" aria-labelledby="t-llegar">
+    <div class="llegar__hoja cartela">
+      <i class="punto" data-parada="7" aria-hidden="true"></i>
+      <h2 class="sec-tit" id="t-llegar">Llegar</h2>
+      <p class="llegar__lede">El casco antiguo es peatonal: el coche se deja en un aparcamiento público y se sigue andando hasta el portal.</p>
+      <div class="llegar__cols">
+        <div class="llegar__b">
+          <h3>${I:coche}En coche</h3>
+<!--llegar-coche-->
+        </div>
+        <div class="llegar__b">
+          <h3>${I:parking}Dónde aparcar</h3>
+<!--llegar-parking-->
+          <p class="llegar__nota">Descuento en un parking cercano: <span class="pc">por confirmar</span>.</p>
+        </div>
+        <div class="llegar__b">
+          <h3>${I:tren}En tren o en autobús</h3>
+<!--llegar-transporte-->
+        </div>
+        <div class="llegar__b llegar__dir">
+          <h3>${I:pin}Las dos direcciones</h3>
+          <p><b>{{calle_alt}}</b><br>{{cp_alt}} · <a href="{{maps_alt}}" target="_blank" rel="noopener">en Google Maps</a></p>
+          <p><b>{{calle_si}}</b><br>Oviedo · <a href="{{maps_si}}" target="_blank" rel="noopener">en Google Maps</a></p>
+          <p><a href="tel:{{tel}}">{{tel_texto}}</a> · <a href="tel:{{tel2}}">{{tel2_texto}}</a><br><a href="mailto:{{correo}}">{{correo}}</a></p>
+        </div>
+      </div>
+      <div class="mapa" id="mapa" data-q="Calle Altamirano 13, 33003 Oviedo, Asturias">
+        <button class="btn btn--linea mapa__btn" type="button" id="mapa-btn">${I:mapa}Ver el mapa de Google</button>
+        <p class="mapa__nota">El mapa es de Google y pone sus cookies: solo se carga si lo pides.</p>
+      </div>
+    </div>
+    <p class="llegar__fin" aria-hidden="true"><span>Altamirano y San Isidoro, en el Oviedo Antiguo.</span></p>
+  </section>
+
+</main>
+
+<!--parte:partes/pie.html-->
+
+<!--datos-fotos-->
+<script src="js/ahora.js"></script>
+<script src="js/reserva.js" defer></script>
+<script src="js/mundo.js" defer></script>
+<script src="js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+ "name": "Apartantiguo · Oviedo Antiguo",
+ "short_name": "Apartantiguo",
+ "lang": "es",
+ "start_url": "./index.html",
+ "display": "browser",
+ "background_color": "#EEEFEA",
+ "theme_color": "#EEEFEA",
+ "icons": [
+  { "src": "marca/icono-512.png", "sizes": "512x512", "type": "image/png" },
+  { "src": "marca/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "_fuente": "ref/DATOS-APARTANTIGUO.md (su web apartantiguo.com, su motor FNS Booking y Turismo Asturias, 2026-12-01). Lo que no está aquí sale «por confirmar».",
+ "nombre": "Apartantiguo",
+ "lema": "Mucho más que unos excelentes apartamentos",
+ "frase": "No queremos que esta sea tu casa, pero sí que te sientas como si estuvieras en ella.",
+ "inaugurado": "julio de 2020",
+ "telefonos": {
+  "principal": { "tel": "+34619060491", "texto": "619 060 491" },
+  "otro": { "tel": "+34984293494", "texto": "984 293 494" }
+ },
+ "correo": "reservas@apartantiguo.com",
+ "facebook": "https://www.facebook.com/ApartAntiguo/",
+ "instagram": "https://www.instagram.com/apartantiguo_oviedo/",
+ "matterport": "https://my.matterport.com/show/?m=icZy6EvcxGw",
+ "titular": { "nombre": "Consulting Complet, S.L.", "cif": "B74386558", "domicilio": "Doctor Casal 10, 4.º B, 33001 Oviedo (Asturias)", "registro": "Registro Mercantil de Asturias", "correo": "consultingcomplet@gmail.es", "correo_otro": "consultingcomplet@gmail.com" },
+ "edificios": {
+  "altamirano": { "nombre": "Altamirano", "calle": "Calle Altamirano, 13", "cp": "33003 Oviedo", "lat": 43.361565, "lon": -5.845581, "registro": "AT1301", "apartamentos": 8, "plazas": 30, "fuente_plazas": "Turismo de Asturias" },
+  "san-isidoro": { "nombre": "San Isidoro", "calle": "Calle San Isidoro, 10", "cp": "33009 Oviedo", "lat": 43.36122, "lon": -5.8429, "registro": "AT1370AS", "registro_por_confirmar": true, "apartamentos": 8, "plazas": 45, "fuente_plazas": "la suma de los máximos de cada apartamento en su web" }
+ },
+ "motor": {
+  "url": "https://booking.ehotelesasturias.com/es/alojamiento/Apartantiguo/bookingonline",
+  "busqueda": "https://booking.ehotelesasturias.com/es/alojamiento/Apartantiguo/busqueda.php",
+  "alojamiento_id": 7907,
+  "nota": "9,4", "comentarios": 6, "subnotas": { "Personal": 95, "Limpieza": 92, "Confort": 95, "Calidad-precio": 93 },
+  "desde": 81, "desde_fecha": "1 de diciembre de 2026",
+  "tarifas": ["Apartamento 3 Personas (cama 150 y sofa cama de 110)", "Loft 4 Pax cama 150 y sofá cama de 140", "Apartamento 4 Personas (2 camas de 90 y un sofá cama de 140)", "Apartamento Superior", "Apartamento 4 Personas (cama de 150 y sofa cama de 140)"]
+ },
+ "apartamentos": [
+  { "id": "porlier-cimadevilla", "nombres": ["Porlier", "Cimadevilla"], "titulo": "Porlier y Cimadevilla", "cuantos": 2, "max": 3, "camas": "Cama de 150 y sofá cama de 110", "ambientes": "en ambientes diferenciados", "texto": "Completamente exteriores, con balconadas al jardín del Palacio de Malleza Toreno y a la calle Altamirano. La cama y el sofá cama, en ambientes diferenciados.", "rasgo": "Balconadas al jardín de Malleza Toreno", "tarifa": "Apartamento 3 Personas (cama 150 y sofa cama de 110)" },
+  { "id": "paraguas-sol", "nombres": ["El Paraguas", "El Sol"], "titulo": "El Paraguas y El Sol", "cuantos": 2, "max": 4, "camas": "Cama de 150 y sofá cama de 140", "ambientes": "en ambientes diferenciados", "texto": "Completamente exteriores, con balconada al Edificio de la Antigua Universidad y galería con vistas a la plaza del General Riego. La cama y el sofá cama, en ambientes diferenciados.", "rasgo": "Galería a la plaza del General Riego", "tarifa": null },
+  { "id": "riego-trascorrales", "nombres": ["El Riego", "Trascorrales"], "titulo": "Lofts El Riego y Trascorrales", "cuantos": 2, "max": 4, "m2": 30, "camas": "Cama de 150 y sofá cama de 140", "ambientes": "en una sola pieza", "texto": "Lofts completamente exteriores de 30 m², con balconada y galería a la plaza del General Riego.", "rasgo": "Balconada y galería a la plaza", "tarifa": "Loft 4 Pax cama 150 y sofá cama de 140" },
+  { "id": "feijoo", "nombres": ["Feijoo"], "titulo": "Feijoo", "cuantos": 1, "max": 4, "camas": "Cama de 150 y sofá cama de 140", "ambientes": "habitación independiente", "texto": "En la planta superior, con vistas al jardín del Palacio de Malleza Toreno y a la calle Altamirano. Amplio salón-cocina y habitación independiente.", "rasgo": "Planta superior, bajo la cubierta", "tarifa": null },
+  { "id": "fontan", "nombres": ["El Fontán"], "titulo": "El Fontán", "cuantos": 1, "max": 4, "camas": "Dos camas de 90 y sofá cama de 140", "ambientes": "habitación independiente", "texto": "Con zonas abuhardilladas y orientado a la Antigua Universidad. Amplio salón-cocina y habitación independiente con dos camas de 90.", "rasgo": "Abuhardillado, mirando a la Universidad", "tarifa": "Apartamento 4 Personas (2 camas de 90 y un sofá cama de 140)" }
+ ],
+ "sitios_nombre": {
+  "Porlier": "la plaza de Porlier", "Cimadevilla": "la calle Cimadevilla", "El Paraguas": "la plaza del Paraguas", "El Sol": "la calle del Sol",
+  "El Riego": "la plaza del General Riego", "Trascorrales": "la plaza de Trascorrales", "Feijoo": "la plaza de Feijoo", "El Fontán": "la plaza del Fontán"
+ },
+ "san_isidoro": [
+  { "id": "bajos", "titulo": "Bajos con terraza al jardín", "unidades": ["B01", "B02"], "max": "6 en el B01 y 5 en el B02", "texto": "Cada uno con su terraza de 10 m² al jardín. Sofá cama de 140 en el salón y dos dormitorios: en el B01, uno con cama de 150 y otro con dos de 90; en el B02, uno con cama de 120 y otro con dos de 90." },
+  { "id": "exteriores", "titulo": "Exteriores con balcón", "unidades": ["101", "102", "201", "202"], "max": "6", "texto": "En la primera y la segunda planta, completamente exteriores: balcón a la calle San Isidoro y una pequeña terraza al jardín. Sofá cama de 140, cama de matrimonio y dos camas de 90." },
+  { "id": "ultima", "titulo": "Última planta", "unidades": ["301", "302"], "max": "5", "texto": "En la tercera planta, con pequeña terraza al jardín y sofá cama de 140. El 301, cama de matrimonio y dos de 90; el 302, cama de matrimonio y una habitación pequeña con una de 90." }
+ ],
+ "equipamiento_texto": "Todos nuestros apartamentos disponen de cocina completa, con lavaplatos, lavadora y nevera. ¡Y cafetera!",
+ "entorno_texto": "A 5 minutos caminando de la zona comercial, del Bulevar de la Sidra, de los mejores restaurantes, de museos y monumentos, y a 2 minutos del Parque de San Francisco."
+}

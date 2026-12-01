@@ -1,0 +1,1083 @@
+[
+ {
+  "nombre": "altamirano-fachada",
+  "origen": "Apartamentos-Altamirano.jpg",
+  "grupo": "altamirano",
+  "estancia": "fachada",
+  "alt": "El edificio de Altamirano en la esquina de la plaza del General Riego: fachada de piedra y revoco crema, galerías blancas acristaladas en las plantas altas y la plaza peatonal con un árbol",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 0.641,
+  "origen_ancho": 2048
+ },
+ {
+  "nombre": "altamirano-esquina",
+  "origen": "Apartamentos-Altamirano-2.jpg",
+  "grupo": "altamirano",
+  "estancia": "fachada",
+  "alt": "La esquina del edificio de Altamirano vista de cerca: las galerías blancas de madera y cristal una encima de otra y los balcones de hierro",
+  "ancho": 1219,
+  "alto": 1375,
+  "anchos": [
+   480,
+   800,
+   1219
+  ],
+  "nitidez": 0.591,
+  "origen_ancho": 1219
+ },
+ {
+  "nombre": "portal-altamirano",
+  "origen": "Puerta-Altamirano.webp",
+  "grupo": "altamirano",
+  "estancia": "portal",
+  "alt": "El portal de Altamirano, 13: marco de piedra, puerta y marco verdes y la placa con el número 13",
+  "ancho": 701,
+  "alto": 883,
+  "anchos": [
+   480,
+   701
+  ],
+  "nitidez": 0.607,
+  "origen_ancho": 701
+ },
+ {
+  "nombre": "porlier-salon",
+  "origen": "Ap_Porlier_Cimadevilla-4.jpg",
+  "grupo": "porlier-cimadevilla",
+  "estancia": "salon",
+  "alt": "Porlier y Cimadevilla: el salón con sofá cama gris, la cocina blanca al fondo y la puerta del baño en la pared verde oscura",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 1.011,
+  "origen_ancho": 2048
+ },
+ {
+  "nombre": "porlier-comedor",
+  "origen": "Ap_Porlier_Cimadevilla-6.jpg",
+  "grupo": "porlier-cimadevilla",
+  "estancia": "salon",
+  "alt": "Porlier y Cimadevilla: mesa redonda de cristal con dos sillas, la cocina con microondas y la televisión en la pared verde",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 1.005,
+  "origen_ancho": 2048
+ },
+ {
+  "nombre": "porlier-cama",
+  "origen": "Ap_Porlier_Cimadevilla-1.jpg",
+  "grupo": "porlier-cimadevilla",
+  "estancia": "dormitorio",
+  "alt": "Porlier y Cimadevilla: la cama de 150 con mesillas blancas y cabecero claro",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 1.021,
+  "origen_ancho": 2048
+ },
+ {
+  "nombre": "porlier-cama-balcon",
+  "origen": "Ap_Porlier_Cimadevilla-3.jpg",
+  "grupo": "porlier-cimadevilla",
+  "estancia": "dormitorio",
+  "alt": "Porlier y Cimadevilla: la cama junto a la pared verde y la puerta del balcón con contraventanas blancas",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 1.107,
+  "origen_ancho": 2048
+ },
+ {
+  "nombre": "porlier-armario",
+  "origen": "Ap_Porlier_Cimadevilla-2.jpg",
+  "grupo": "porlier-cimadevilla",
+  "estancia": "dormitorio",
+  "alt": "Porlier y Cimadevilla: el armario abierto junto a la cama y las ventanas del balcón",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 0.924,
+  "origen_ancho": 2048
+ },
+ {
+  "nombre": "porlier-bano",
+  "origen": "Ap_Porlier_Cimadevilla-5.jpg",
+  "grupo": "porlier-cimadevilla",
+  "estancia": "bano",
+  "alt": "Porlier y Cimadevilla: baño gris con ducha de obra, lavabo de pared, secador y radiador toallero",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 1.105,
+  "origen_ancho": 2048
+ },
+ {
+  "nombre": "paraguas-salon",
+  "origen": "Ap_Paraguas_Sol-5.jpg",
+  "grupo": "paraguas-sol",
+  "estancia": "salon",
+  "alt": "El Paraguas y El Sol: sofá cama gris en primer plano, mesa redonda y la cocina blanca entre paredes azul cobalto",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 1.121,
+  "origen_ancho": 2048
+ },
+ {
+  "nombre": "paraguas-sofa",
+  "origen": "Ap_Paraguas_Sol-3.jpg",
+  "grupo": "paraguas-sol",
+  "estancia": "salon",
+  "alt": "El Paraguas y El Sol: el sofá cama de 140, la mesa con sillas azules y la pared azul cobalto del fondo",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 1.068,
+  "origen_ancho": 2048
+ },
+ {
+  "nombre": "paraguas-sofa-2",
+  "origen": "Ap_Paraguas_Sol-6.jpg",
+  "grupo": "paraguas-sol",
+  "estancia": "salon",
+  "alt": "El Paraguas y El Sol: el sofá cama gris de frente bajo tres cuadros, junto a la ventana con contraventana",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 1.966,
+  "origen_ancho": 2048
+ },
+ {
+  "nombre": "paraguas-cama",
+  "origen": "Ap_Paraguas_Sol-1.jpg",
+  "grupo": "paraguas-sol",
+  "estancia": "dormitorio",
+  "alt": "El Paraguas y El Sol: la cama de 150 con cojines azules y amarillos, la pared azul cobalto y la galería al fondo",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 1.046,
+  "origen_ancho": 2048
+ },
+ {
+  "nombre": "paraguas-cama-2",
+  "origen": "Ap_Paraguas_Sol-2.jpg",
+  "grupo": "paraguas-sol",
+  "estancia": "dormitorio",
+  "alt": "El Paraguas y El Sol: la cama vista desde el salón, con el sofá al fondo",
+  "ancho": 1920,
+  "alto": 1393,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 0.965,
+  "origen_ancho": 2048
+ },
+ {
+  "nombre": "paraguas-bano",
+  "origen": "Ap_Paraguas_Sol-4.jpg",
+  "grupo": "paraguas-sol",
+  "estancia": "bano",
+  "alt": "El Paraguas y El Sol: baño gris con ducha de obra con mampara, lavabo sobre repisa y espejo",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 1.0,
+  "origen_ancho": 2048
+ },
+ {
+  "nombre": "riego-pieza",
+  "origen": "Loft_Riego_Trascorrales-3-scaled.jpg",
+  "grupo": "riego-trascorrales",
+  "estancia": "pieza",
+  "alt": "Loft El Riego o Trascorrales: en una sola pieza, la cama de 150, la mesa de comedor y la cocina blanca",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 0.802,
+  "origen_ancho": 2560
+ },
+ {
+  "nombre": "riego-comedor",
+  "origen": "Loft_Riego_Trascorrales-2.jpg",
+  "grupo": "riego-trascorrales",
+  "estancia": "pieza",
+  "alt": "Loft: la mesa de comedor con cuatro sillas, la cocina con campana y la cama al fondo",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 0.94,
+  "origen_ancho": 2048
+ },
+ {
+  "nombre": "riego-luz",
+  "origen": "Loft_Riego_Trascorrales-5.jpg",
+  "grupo": "riego-trascorrales",
+  "estancia": "pieza",
+  "alt": "Loft: desde la cama, la mesa, el sofá cama y la pared verde oscura, con sol en el suelo de madera",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 0.996,
+  "origen_ancho": 2048
+ },
+ {
+  "nombre": "riego-entrada",
+  "origen": "Loft_Riego_Trascorrales-1.jpg",
+  "grupo": "riego-trascorrales",
+  "estancia": "entrada",
+  "alt": "Loft: la entrada, con armario empotrado, cómoda y la plancha, y la pieza al fondo",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 1.032,
+  "origen_ancho": 2048
+ },
+ {
+  "nombre": "riego-bano",
+  "origen": "Loft_Riego_Trascorrales-4.jpg",
+  "grupo": "riego-trascorrales",
+  "estancia": "bano",
+  "alt": "Loft: baño gris con ducha de obra, lavabo de pared y radiador toallero",
+  "ancho": 1920,
+  "alto": 1462,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 1.217,
+  "origen_ancho": 2048
+ },
+ {
+  "nombre": "feijoo-salon",
+  "origen": "Ap_Feijoo-2.jpg",
+  "grupo": "feijoo",
+  "estancia": "salon",
+  "alt": "Feijoo: el salón bajo la cubierta, con un lucernario, mesa de comedor, cuadros y la puerta del dormitorio",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 0.899,
+  "origen_ancho": 2048
+ },
+ {
+  "nombre": "feijoo-sol",
+  "origen": "Ap_Feijoo-6.jpg",
+  "grupo": "feijoo",
+  "estancia": "salon",
+  "alt": "Feijoo: el sol del lucernario en el suelo, el sofá cama gris y la mesa de comedor",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 0.864,
+  "origen_ancho": 2048
+ },
+ {
+  "nombre": "feijoo-cocina",
+  "origen": "Ap_Feijoo-3.jpg",
+  "grupo": "feijoo",
+  "estancia": "salon",
+  "alt": "Feijoo: la cocina gris y blanca con microondas, la mesa y el techo abuhardillado",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 0.972,
+  "origen_ancho": 2048
+ },
+ {
+  "nombre": "feijoo-comedor",
+  "origen": "Ap_Feijoo-5.jpg",
+  "grupo": "feijoo",
+  "estancia": "salon",
+  "alt": "Feijoo: la mesa de comedor con luz de la ventana abuhardillada y la cocina al fondo",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 0.983,
+  "origen_ancho": 2048
+ },
+ {
+  "nombre": "feijoo-cama",
+  "origen": "Ap_Feijoo-1.jpg",
+  "grupo": "feijoo",
+  "estancia": "dormitorio",
+  "alt": "Feijoo: la habitación independiente, con cama de 150, cabecero azul oscuro y armario",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 0.901,
+  "origen_ancho": 2048
+ },
+ {
+  "nombre": "feijoo-bano",
+  "origen": "Ap_Feijoo-4.jpg",
+  "grupo": "feijoo",
+  "estancia": "bano",
+  "alt": "Feijoo: baño gris con ducha de obra, lavabo de pared y espejo con lupa",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 1.363,
+  "origen_ancho": 2048
+ },
+ {
+  "nombre": "fontan-salon",
+  "origen": "Ap_Fontan-1.jpg",
+  "grupo": "fontan",
+  "estancia": "salon",
+  "alt": "El Fontán: salón abuhardillado con el lucernario abierto, la mesa de comedor y el sofá cama gris",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 0.946,
+  "origen_ancho": 2048
+ },
+ {
+  "nombre": "fontan-cocina",
+  "origen": "Ap_Fontan-2.jpg",
+  "grupo": "fontan",
+  "estancia": "salon",
+  "alt": "El Fontán: la cocina blanca bajo la cubierta, la mesa y la televisión en la pared gris",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 1.014,
+  "origen_ancho": 2048
+ },
+ {
+  "nombre": "fontan-mesa",
+  "origen": "Ap_Fontan-3.jpg",
+  "grupo": "fontan",
+  "estancia": "salon",
+  "alt": "El Fontán: la mesa puesta bajo la ventana abuhardillada, el sofá y la puerta de la habitación",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 0.939,
+  "origen_ancho": 2048
+ },
+ {
+  "nombre": "fontan-camas",
+  "origen": "Ap_Fontan-5.jpg",
+  "grupo": "fontan",
+  "estancia": "dormitorio",
+  "alt": "El Fontán: la habitación independiente con dos camas de 90 juntas bajo un lucernario",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 0.948,
+  "origen_ancho": 2048
+ },
+ {
+  "nombre": "fontan-bano",
+  "origen": "Ap_Fontan-4.jpg",
+  "grupo": "fontan",
+  "estancia": "bano",
+  "alt": "El Fontán: baño gris con ducha de obra, lavabo de pared y radiador toallero",
+  "ancho": 1920,
+  "alto": 1462,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 1.217,
+  "origen_ancho": 2048
+ },
+ {
+  "nombre": "portal-san-isidoro",
+  "origen": "Puerta-San-Isidoro.webp",
+  "grupo": "san-isidoro",
+  "estancia": "portal",
+  "alt": "El portal de San Isidoro, 10: arco de piedra con el número 10 tallado y puerta de madera con montante",
+  "ancho": 701,
+  "alto": 883,
+  "anchos": [
+   480,
+   701
+  ],
+  "nitidez": 0.954,
+  "origen_ancho": 701
+ },
+ {
+  "nombre": "san-isidoro-calle",
+  "origen": "home-san-isidoro.webp",
+  "grupo": "san-isidoro",
+  "estancia": "calle",
+  "alt": "La calle San Isidoro: casas de piedra y revoco, balcones de hierro y la calle estrecha y peatonal",
+  "ancho": 621,
+  "alto": 539,
+  "anchos": [
+   480,
+   621
+  ],
+  "nitidez": 0.818,
+  "origen_ancho": 621
+ },
+ {
+  "nombre": "jardin",
+  "origen": "foto-jardin-2-scaled.jpg",
+  "grupo": "san-isidoro",
+  "estancia": "jardin",
+  "alt": "El jardín de San Isidoro: césped, caminos de piedra, mesas y sillas, el muro de piedra antiguo y la fachada interior con franjas y balcones verdes",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 0.747,
+  "origen_ancho": 2560
+ },
+ {
+  "nombre": "jardin-mesas",
+  "origen": "FOTO-JARDIN-1-scaled.jpg",
+  "grupo": "san-isidoro",
+  "estancia": "jardin",
+  "alt": "El jardín visto desde la esquina: mesas de terraza y sillas sobre el césped, un camino de piedras y helechos junto al muro",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 0.688,
+  "origen_ancho": 2560
+ },
+ {
+  "nombre": "terraza-bajos",
+  "origen": "Foto-Terraza-B01-y-B02-scaled.jpg",
+  "grupo": "bajos",
+  "estancia": "terraza",
+  "alt": "Las terrazas de los bajos B01 y B02, sobre el jardín: mesas y sillas, el césped y el muro de piedra",
+  "ancho": 1920,
+  "alto": 2560,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 0.69,
+  "origen_ancho": 1920
+ },
+ {
+  "nombre": "b01-salon",
+  "origen": "B01-salon-scaled.jpg",
+  "grupo": "bajos",
+  "estancia": "salon",
+  "alt": "B01: salón con sofá cama gris, mesa para cuatro y pared gris azulada con la televisión",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 0.761,
+  "origen_ancho": 2560
+ },
+ {
+  "nombre": "b01-salon-2",
+  "origen": "B01-salon-2-scaled.jpg",
+  "grupo": "bajos",
+  "estancia": "salon",
+  "alt": "B01: el sofá cama, la cocina y la puerta acristalada que sale a la terraza",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 0.778,
+  "origen_ancho": 2560
+ },
+ {
+  "nombre": "b01-cocina",
+  "origen": "B01-Cocina-scaled.jpg",
+  "grupo": "bajos",
+  "estancia": "salon",
+  "alt": "B01: cocina blanca con nevera alta, microondas, lavavajillas y una mesa junto a la ventana",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 0.702,
+  "origen_ancho": 2560
+ },
+ {
+  "nombre": "b02-salon",
+  "origen": "B02-salon-scaled.jpg",
+  "grupo": "bajos",
+  "estancia": "salon",
+  "alt": "B02: salón con sofá cama gris, mesa de comedor y el mueble rojo de la televisión",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 0.799,
+  "origen_ancho": 2560
+ },
+ {
+  "nombre": "b02-mesa",
+  "origen": "B02-salon-2-scaled.jpg",
+  "grupo": "bajos",
+  "estancia": "salon",
+  "alt": "B02: la mesa puesta delante de la pared gris azulada con cuadros y el mueble rojo",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 0.693,
+  "origen_ancho": 2560
+ },
+ {
+  "nombre": "b01-cama",
+  "origen": "B01-habitacion-principal-scaled.jpg",
+  "grupo": "bajos",
+  "estancia": "dormitorio",
+  "alt": "B01: el dormitorio principal con cama de 150, estantería blanca y ventana con visillos",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 0.693,
+  "origen_ancho": 2560
+ },
+ {
+  "nombre": "b01-camas",
+  "origen": "B01-2-camas-scaled.jpg",
+  "grupo": "bajos",
+  "estancia": "dormitorio",
+  "alt": "B01: el otro dormitorio, con dos camas de 90 y cojines rojos",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 0.744,
+  "origen_ancho": 2560
+ },
+ {
+  "nombre": "b02-cama",
+  "origen": "B02-cama-120-scaled.jpg",
+  "grupo": "bajos",
+  "estancia": "dormitorio",
+  "alt": "B02: el dormitorio con cama de 120 y un armario abierto",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 0.687,
+  "origen_ancho": 2560
+ },
+ {
+  "nombre": "b02-camas",
+  "origen": "B02-2-camas-scaled.jpg",
+  "grupo": "bajos",
+  "estancia": "dormitorio",
+  "alt": "B02: el dormitorio con dos camas de 90, mesilla con lámpara y radiador",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 0.872,
+  "origen_ancho": 2560
+ },
+ {
+  "nombre": "b01-bano",
+  "origen": "B01-bano-scaled.jpg",
+  "grupo": "bajos",
+  "estancia": "bano",
+  "alt": "B01: baño con ducha acristalada, lavabo con mueble de madera y paredes de piedra clara",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 0.637,
+  "origen_ancho": 2560
+ },
+ {
+  "nombre": "ext-salon",
+  "origen": "101-Salon-1-y-2-scaled.jpg",
+  "grupo": "exteriores",
+  "estancia": "salon",
+  "alt": "101 y 201: salón con mesa para cuatro, sofá cama gris y la pared azul cobalto con la televisión",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 0.721,
+  "origen_ancho": 2560
+ },
+ {
+  "nombre": "ext-salon-azul",
+  "origen": "101-primera-y-segunda-Salon-parcial-scaled.jpg",
+  "grupo": "exteriores",
+  "estancia": "salon",
+  "alt": "101 y 201: la pared azul cobalto con cuadros de Oviedo, la televisión y un jarrón alto",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 0.66,
+  "origen_ancho": 2560
+ },
+ {
+  "nombre": "ext-cocina",
+  "origen": "101-primera-y-segunda-planta-cocina-scaled.jpg",
+  "grupo": "exteriores",
+  "estancia": "salon",
+  "alt": "101 y 201: cocina blanca con nevera alta y microondas, y la mesa puesta",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 0.711,
+  "origen_ancho": 2560
+ },
+ {
+  "nombre": "ext-salon-102",
+  "origen": "102-salon-parcial-2-scaled.jpg",
+  "grupo": "exteriores",
+  "estancia": "salon",
+  "alt": "102: un cuadro del Oviedo de colores sobre la pared azul cobalto",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 0.607,
+  "origen_ancho": 2560
+ },
+ {
+  "nombre": "ext-cama-balcon",
+  "origen": "101-Primera-y-segunda-planta-hab.-Principal-scaled.jpg",
+  "grupo": "exteriores",
+  "estancia": "dormitorio",
+  "alt": "101 y 201: la cama de matrimonio y el balcón abierto a la calle San Isidoro, con su barandilla de hierro y flores",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 0.791,
+  "origen_ancho": 2560
+ },
+ {
+  "nombre": "ext-cama",
+  "origen": "101-primera-y-segunda-planta-principal-scaled.jpg",
+  "grupo": "exteriores",
+  "estancia": "dormitorio",
+  "alt": "101 y 201: la habitación principal con lámparas azules, estantería blanca y la puerta del balcón",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 0.701,
+  "origen_ancho": 2560
+ },
+ {
+  "nombre": "ext-camas",
+  "origen": "101-Primera-y-Segunda-2-camas-scaled.jpg",
+  "grupo": "exteriores",
+  "estancia": "dormitorio",
+  "alt": "101 y 201: la habitación de dos camas de 90 juntas, con dos ventanas",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 0.773,
+  "origen_ancho": 2560
+ },
+ {
+  "nombre": "ext-cama-102",
+  "origen": "102-Cama-135-scaled.jpg",
+  "grupo": "exteriores",
+  "estancia": "dormitorio",
+  "alt": "102: la cama de 135 con cojines amarillo y azul bajo la ventana",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 0.749,
+  "origen_ancho": 2560
+ },
+ {
+  "nombre": "ext-camas-202",
+  "origen": "202-dos-camas-scaled.jpg",
+  "grupo": "exteriores",
+  "estancia": "dormitorio",
+  "alt": "202: dos camas de hierro blanco con colchas azules y lámparas en las mesillas",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 0.91,
+  "origen_ancho": 2560
+ },
+ {
+  "nombre": "ext-vistas",
+  "origen": "101-primera-y-segunda-vistas-scaled.jpg",
+  "grupo": "exteriores",
+  "estancia": "vistas",
+  "alt": "101 y 201: desde la cama, el balcón abierto con flores y, enfrente, una galería de madera de la calle San Isidoro",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 0.768,
+  "origen_ancho": 2560
+ },
+ {
+  "nombre": "ult-salon",
+  "origen": "301-Salon-scaled.jpg",
+  "grupo": "ultima",
+  "estancia": "salon",
+  "alt": "301: salón con sofá cama gris, la cocina blanca y la puerta del balcón, junto a la pared verde oscura",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 0.738,
+  "origen_ancho": 2560
+ },
+ {
+  "nombre": "ult-salon-302",
+  "origen": "302-scaled.jpg",
+  "grupo": "ultima",
+  "estancia": "salon",
+  "alt": "302: desde la habitación, el salón con la pared verde oscura, la mesa y el sofá cama",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 0.666,
+  "origen_ancho": 2560
+ },
+ {
+  "nombre": "ult-cocina",
+  "origen": "302-cocina-scaled.jpg",
+  "grupo": "ultima",
+  "estancia": "salon",
+  "alt": "302: la cocina blanca con campana, microondas, nevera alta y cafetera",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 0.658,
+  "origen_ancho": 2560
+ },
+ {
+  "nombre": "ult-cama-301",
+  "origen": "301-habitacion-Principal-scaled.jpg",
+  "grupo": "ultima",
+  "estancia": "dormitorio",
+  "alt": "301: la habitación principal con cama de hierro blanco y dos ventanas con visillos",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 0.821,
+  "origen_ancho": 2560
+ },
+ {
+  "nombre": "ult-camas-301",
+  "origen": "301-dos-camas-scaled.jpg",
+  "grupo": "ultima",
+  "estancia": "dormitorio",
+  "alt": "301: la habitación con dos camas de 90 de hierro blanco",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 0.73,
+  "origen_ancho": 2560
+ },
+ {
+  "nombre": "ult-cama-302",
+  "origen": "302-habitacion-principal-scaled.jpg",
+  "grupo": "ultima",
+  "estancia": "dormitorio",
+  "alt": "302: la cama de matrimonio con cojines amarillos y una mesilla verde",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 0.955,
+  "origen_ancho": 2560
+ },
+ {
+  "nombre": "ult-cama-pequena",
+  "origen": "302-habitacion-1-cama-scaled.jpg",
+  "grupo": "ultima",
+  "estancia": "dormitorio",
+  "alt": "302: la habitación pequeña con una cama de 90",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 0.792,
+  "origen_ancho": 2560
+ },
+ {
+  "nombre": "ult-bano",
+  "origen": "302-Bano-scaled.jpg",
+  "grupo": "ultima",
+  "estancia": "bano",
+  "alt": "302: baño con ducha a ras de suelo, lavabo y paredes de piedra clara",
+  "ancho": 1920,
+  "alto": 1440,
+  "anchos": [
+   480,
+   800,
+   1280,
+   1920
+  ],
+  "nitidez": 0.734,
+  "origen_ancho": 2560
+ }
+]

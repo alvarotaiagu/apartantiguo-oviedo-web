@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mundo · prueba</title>
+<!-- Página de prueba del mundo (agente Mundo 3D): solo el módulo, con las variables de la Web y su propio Antiguo.ahora().
+     Para mirarlo en Chrome: http://localhost:9062/scripts/mundo-prueba.html?fps (y ?fecha=AAAA-MM-DD, ?hora=HH:MM, ?ligera,
+     ?densidad=sobria). El deslizador de abajo mueve s (0 … 7) como lo haría el scroll de la página. -->
+<style>
+  :root { --fondo: #EEEFEA; --fondo-2: #E3E5DE; --superficie: #F9F9F6; --texto: #18211A; --texto-suave: #4A544C; --marca: #334D2A; --marca-hondo: #26391F;
+    --sobre-acento: #F4F4F0; --cobalto: #24449A; --linea: #CDD1C8; --canto: #D5D8CF; --cabecera: 64px; --margen: 24px; --curva: cubic-bezier(.2, .8, .2, 1);
+    --letra-texto: system-ui, sans-serif; --letra-titular: system-ui, sans-serif; }
+  html, body { margin: 0; background: var(--fondo); font-family: system-ui, sans-serif; }
+  .mundo { position: fixed; inset: 0; z-index: 0; overflow: hidden; background: var(--fondo); }
+  .mundo__respaldo { position: absolute; inset: 0; display: grid; place-items: center; }
+  .mundo__nombre { background: var(--marca); color: #fff; padding: 2rem; }
+  .mando { position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 5; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; background: var(--superficie); border: 1.5px solid var(--texto); padding: 8px; font: 13px system-ui; }
+  .mando input[type=range] { flex: 1; min-width: 160px; }
+</style>
+<link rel="stylesheet" href="../css/mundo.css">
+</head>
+<body>
+<div data-modulo="mundo" class="mundo" id="mundo"><div class="mundo__respaldo"><p class="mundo__nombre">Apartantiguo</p></div></div>
+<form class="mando" onsubmit="return false">
+  <label>s <input id="s" type="range" min="0" max="7" step="0.01" value="0"></label><output id="so">0</output>
+  <select id="sitio"><option value="">(sitio)</option></select>
+</form>
+<script>
+  // Antiguo.ahora() de prueba: ?fecha=AAAA-MM-DD y ?hora=HH:MM en hora de Madrid (aquí, UTC+1 en invierno, UTC+2 en verano)
+  (function () {
+    var q = new URLSearchParams(location.search), f = q.get('fecha'), h = q.get('hora'), fijo = null, t0 = Date.now();
+    if (f || h) {
+      var hoy = new Date(), d = (f || hoy.toISOString().slice(0, 10)).split('-').map(Number), hm = (h || '12:00').split(':').map(Number);
+      var mes = d[1], verano = mes > 3 && mes < 10 || (mes === 3 && d[2] >= 29) || (mes === 10 && d[2] < 25);
+      fijo = Date.UTC(d[0], d[1] - 1, d[2], hm[0] - (verano ? 2 : 1), hm[1]);
+    }
+    window.Antiguo = window.Antiguo || {};
+    window.Antiguo.ahora = function () { return new Date(fijo === null ? Date.now() : fijo + (Date.now() - t0)); };
+    if (q.get('densidad') === 'sobria') document.documentElement.classList.add('densidad-sobria');
+  })();
+</script>
+<script src="../js/mundo.js" defer></script>
+<script>
+  addEventListener('DOMContentLoaded', function () {
+    var q = new URLSearchParams(location.search), el = document.getElementById('mundo');
+    var reducido = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var inst = window.Antiguo.mundo.montar(el, { movimiento: !reducido, densidad: q.get('densidad') === 'sobria' ? 'sobria' : 'antiguo', webgl: !q.has('sin-webgl'), ligera: q.has('ligera') });
+    var s = document.getElementById('s'), so = document.getElementById('so'), sel = document.getElementById('sitio');
+    s.addEventListener('input', function () { so.textContent = s.value; document.dispatchEvent(new CustomEvent('antiguo:recorrido', { detail: { s: +s.value }, bubbles: true })); });
+    fetch('../data/mundo-sitios.json').then(function (r) { return r.json(); }).then(function (j) {
+      j.sitios.forEach(function (x) { var o = document.createElement('option'); o.value = x.id; o.textContent = x.nombre; sel.appendChild(o); });
+    });
+    sel.addEventListener('change', function () { document.dispatchEvent(new CustomEvent('antiguo:sitio', { detail: { id: sel.value || null }, bubbles: true })); });
+    addEventListener('antiguo:edificio', function (e) { so.textContent = 'tocado: ' + e.detail.id; });
+    void inst;
+  });
+</script>
+</body>
+</html>
