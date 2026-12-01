@@ -344,7 +344,10 @@ export async function crear(ctx) {
   sol.shadow.mapSize.set(mapa, mapa);
   sol.shadow.bias = -0.0004;
   escena.add(sol, sol.target);
-  const cieloL = new THREE.HemisphereLight('#d3dce6', '#7a725f', 1.16);
+  // Three r160 (luces físicas) divide la luz de cielo entre π: sin este factor la maqueta sale gris de día y, de noche,
+  // del mismo azul que el fondo (no se veía). 2,6 ≈ π × 0,83: de día escayola casi blanca sin quemar; de noche, azul claro.
+  const K_CIELO = 2.6;
+  const cieloL = new THREE.HemisphereLight('#d3dce6', '#7a725f', 1.16 * K_CIELO);
   escena.add(cieloL);
 
   // ---- lo que marca un sitio: anillo, edificio resaltado; rutas
@@ -406,7 +409,7 @@ export async function crear(ctx) {
     sol.castShadow = c.sombras && niveles.sombras;
     cieloL.color.setRGB(c.luz.hc[0], c.luz.hc[1], c.luz.hc[2], THREE.SRGBColorSpace);
     cieloL.groundColor.setRGB(c.luz.hs[0], c.luz.hs[1], c.luz.hs[2], THREE.SRGBColorSpace);
-    cieloL.intensity = c.luz.hi;
+    cieloL.intensity = c.luz.hi * K_CIELO;
     noche = c.luz.noche;
     const v = util.lim((noche - 0.3) / 0.5, 0, 1);
     mVentanas.visible = v > 0.01; matVentana.opacity = v;

@@ -13,7 +13,10 @@ function huella(rel) {
   if (huellas.has(rel)) return huellas.get(rel);
   const f = path.join(RAIZ, rel);
   if (!fs.existsSync(f)) return null;
-  const h = crypto.createHash('sha1').update(fs.readFileSync(f)).digest('hex').slice(0, 8);
+  const sha = crypto.createHash('sha1').update(fs.readFileSync(f));
+  // js/mundo.js pide js/mundo/escena.js con su misma ?v=: la huella cuenta los dos, o un cambio solo en escena.js no llegaría
+  if (rel === 'js/mundo.js') sha.update(fs.readFileSync(path.join(RAIZ, 'js/mundo/escena.js')));
+  const h = sha.digest('hex').slice(0, 8);
   huellas.set(rel, h);
   return h;
 }
