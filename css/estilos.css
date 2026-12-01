@@ -456,7 +456,7 @@ html.con-foco :focus-visible { outline-width: 1px; outline-offset: 5px; }
 
 /* ============ móvil: las cartelas a todo el ancho y menos hueco entre paradas ============ */
 @media (max-width: 759px) {
-  .portada { padding-bottom: 22px; }
+  .portada { padding-bottom: 72px; }   /* deja libre la esquina del botón fijo «Ver plano» (40 px + 12 px): no pisa «Ver fechas» / «Llamar» */
   .portada::before { background: linear-gradient(to top, rgb(238 239 234 / .96) 0%, rgb(238 239 234 / .86) 46%, rgb(238 239 234 / 0) 78%); }
   .rotulo { max-width: calc(100vw - 2 * var(--margen)); }
   .edificio, .cerca, .reservar, .llegar { padding-top: 52svh; }
