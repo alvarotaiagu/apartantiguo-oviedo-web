@@ -16,7 +16,8 @@
 .mundo--planb-listo .mundo-planb { opacity: 1; }
 .mundo-planb__lamina { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
 .mundo-planb__lamina.se-mueve { will-change: transform; }
-.pb-svg { display: block; overflow: visible; }
+.pb-svg { position: relative; display: block; overflow: visible; max-width: none; }   /* base.css limita los svg a 100 %: la lámina mide 3.932 unidades y se encogía */
+.pb-lienzo { position: absolute; left: 0; top: 0; display: block; max-width: none; }
 .pb-t { fill: var(--pb-t, #F1EEE8); }
 .pb-l { fill: var(--pb-l, #DCD7CD); }
 .pb-r { fill: var(--pb-r, #E7E3DB); }

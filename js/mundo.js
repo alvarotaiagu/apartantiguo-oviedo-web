@@ -315,7 +315,7 @@
       '<g class="pb-edificios">' + cuerpo + torre + '</g>' +
       '<rect class="pb-noche" x="' + vb[0] + '" y="' + vb[1] + '" width="' + vb[2] + '" height="' + vb[3] + '"/>' +
       '<g class="pb-luces"></g><g class="pb-marca"></g></svg>';
-    return { svg: svg, vb: vb, P: P, X: X, Y: Y, n: eds.length, bandas: bandas.length, clientes: cli };
+    return { svg: svg, vb: vb, P: P, X: X, Y: Y, n: eds.length, bandas: bandas.length, clientes: cli, suelo: { m: m, w: IW, h: IH } };
   }
 
   /** Envolvente convexa (monótona de Andrew) de puntos [x, z]; sentido antihorario en (x, z). */
@@ -711,6 +711,25 @@
       var d = datos, S = svgMaqueta(d.dec, { suelo: RAIZ + 'img/mundo/suelo-1024.webp' });
       lamina.innerHTML = S.svg;
       var svg = lamina.firstChild, gSombra = svg.querySelector('.pb-sombra'), gRutas = svg.querySelector('.pb-rutas'), gLuces = svg.querySelector('.pb-luces'), gMarca = svg.querySelector('.pb-marca');
+      // el suelo va en un lienzo bajo la lámina: como <image> del SVG, a pantalla completa, Chrome lo tomaba por el LCP
+      // (4 s en el móvil lento); un <canvas> no cuenta y se ve igual. La noche (multiply) lo oscurece igual: lámina y
+      // lienzo están en el mismo contexto de apilamiento.
+      (function () {
+        var im0 = svg.querySelector('.pb-suelo'); if (!im0) return;
+        var src = im0.getAttribute('href'), F = 0.35, cv = DOC.createElement('canvas');
+        im0.parentNode.removeChild(im0);
+        cv.className = 'pb-lienzo'; cv.setAttribute('aria-hidden', 'true');
+        cv.width = Math.round(S.vb[2] * F); cv.height = Math.round(S.vb[3] * F);
+        cv.style.width = S.vb[2] + 'px'; cv.style.height = S.vb[3] + 'px';
+        lamina.insertBefore(cv, svg);
+        var im = new Image();
+        im.onload = function () {
+          var c = cv.getContext('2d'), g = S.suelo.m; if (!c) return;
+          c.setTransform(F, 0, 0, F, -S.vb[0] * F, -S.vb[1] * F); c.transform(g[0], g[1], g[2], g[3], g[4], g[5]);
+          c.imageSmoothingQuality = 'high'; c.drawImage(im, 0, 0, S.suelo.w, S.suelo.h);
+        };
+        im.src = src;
+      })();
       var V = d.dec.esc.vista0, P = S.P, nu = d.dec.esc.nucleo;
       var nucleo = d.dec.edificios.filter(function (e) { return e.c[0] > nu.x0 && e.c[0] < nu.x1 && e.c[1] > nu.z0 && e.c[1] < nu.z1; });
       var clis = { altamirano: [], 'san-isidoro': [] };
